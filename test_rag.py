@@ -1,6 +1,13 @@
-from rag_langchain import load_pdf, build_vector_store, ask_rag
+from rag_langchain_new import load_pdf, build_vector_store, ask_rag
 
-text = load_pdf("temp.pdf")
-build_vector_store(text)
+if __name__ == "__main__":
+    import sys
 
-print(ask_rag("What is diabetes?"))
+    if len(sys.argv) < 2:
+        print("Usage: python test_rag.py <path-to-medical.pdf>")
+        raise SystemExit(1)
+
+    pdf_path = sys.argv[1]
+    text = load_pdf(pdf_path)
+    build_vector_store(text, pdf_path)
+    print(ask_rag("What are the key topics covered in this document?"))
