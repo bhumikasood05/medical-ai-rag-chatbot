@@ -1,0 +1,1652 @@
+{
+  "corpus_docs": 10,
+  "corpus_chunks": 12,
+  "vocab_size": 355,
+  "dense_backend": "TF-IDF Cosine Vector",
+  "total_queries": 55,
+  "answerable_queries": 45,
+  "absent_queries": 10,
+  "results": {
+    "bm25": {
+      "mode": "bm25",
+      "answerable_count": 45,
+      "absent_count": 10,
+      "recall_at_1": 0.6389,
+      "recall_at_3": 0.8611,
+      "recall_at_5": 0.8722,
+      "precision_at_3": 0.4667,
+      "mrr": 0.8556,
+      "absent_zero_hit_rate": 0.7,
+      "latency_p50_ms": 0.095,
+      "latency_p95_ms": 0.159,
+      "category_mrr": {
+        "ambiguous": 0.8,
+        "layman_symptom": 0.65,
+        "multi_condition": 0.9,
+        "paraphrased": 0.95
+      },
+      "per_query": [
+        {
+          "id": "P01",
+          "category": "paraphrased",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "diabetes.txt",
+            "thyroid.txt",
+            "mental_health.txt"
+          ],
+          "latency_ms": 0.268
+        },
+        {
+          "id": "P02",
+          "category": "paraphrased",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "diabetes.txt",
+            "nutrition.txt",
+            "hypertension.txt"
+          ],
+          "latency_ms": 0.174
+        },
+        {
+          "id": "P03",
+          "category": "paraphrased",
+          "first_relevant_rank": 2,
+          "rr": 0.5,
+          "top3_sources": [
+            "diabetes.txt",
+            "heart_disease.txt",
+            "mental_health.txt"
+          ],
+          "latency_ms": 0.147
+        },
+        {
+          "id": "P04",
+          "category": "paraphrased",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "heart_disease.txt",
+            "diabetes.txt",
+            "hypertension.txt"
+          ],
+          "latency_ms": 0.124
+        },
+        {
+          "id": "P05",
+          "category": "paraphrased",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "anemia.txt",
+            "thyroid.txt",
+            "diabetes.txt"
+          ],
+          "latency_ms": 0.144
+        },
+        {
+          "id": "P06",
+          "category": "paraphrased",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "anemia.txt",
+            "nutrition.txt",
+            "immunity.txt"
+          ],
+          "latency_ms": 0.132
+        },
+        {
+          "id": "P07",
+          "category": "paraphrased",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "asthma.txt"
+          ],
+          "latency_ms": 0.075
+        },
+        {
+          "id": "P08",
+          "category": "paraphrased",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "asthma.txt",
+            "heart_disease.txt",
+            "diabetes.txt"
+          ],
+          "latency_ms": 0.094
+        },
+        {
+          "id": "P09",
+          "category": "paraphrased",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "fever.txt",
+            "diabetes.txt",
+            "anemia.txt"
+          ],
+          "latency_ms": 0.122
+        },
+        {
+          "id": "P10",
+          "category": "paraphrased",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "fever.txt",
+            "mental_health.txt",
+            "diabetes.txt"
+          ],
+          "latency_ms": 0.102
+        },
+        {
+          "id": "P11",
+          "category": "paraphrased",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "hypertension.txt",
+            "fever.txt",
+            "heart_disease.txt"
+          ],
+          "latency_ms": 0.091
+        },
+        {
+          "id": "P12",
+          "category": "paraphrased",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "hypertension.txt",
+            "nutrition.txt",
+            "immunity.txt"
+          ],
+          "latency_ms": 0.129
+        },
+        {
+          "id": "P13",
+          "category": "paraphrased",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "immunity.txt",
+            "fever.txt",
+            "hypertension.txt"
+          ],
+          "latency_ms": 0.105
+        },
+        {
+          "id": "P14",
+          "category": "paraphrased",
+          "first_relevant_rank": 2,
+          "rr": 0.5,
+          "top3_sources": [
+            "mental_health.txt",
+            "immunity.txt",
+            "fever.txt"
+          ],
+          "latency_ms": 0.116
+        },
+        {
+          "id": "P15",
+          "category": "paraphrased",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "mental_health.txt",
+            "hypertension.txt",
+            "diabetes.txt"
+          ],
+          "latency_ms": 0.119
+        },
+        {
+          "id": "P16",
+          "category": "paraphrased",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "mental_health.txt",
+            "fever.txt",
+            "thyroid.txt"
+          ],
+          "latency_ms": 0.152
+        },
+        {
+          "id": "P17",
+          "category": "paraphrased",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "nutrition.txt",
+            "mental_health.txt",
+            "anemia.txt"
+          ],
+          "latency_ms": 0.11
+        },
+        {
+          "id": "P18",
+          "category": "paraphrased",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "nutrition.txt",
+            "immunity.txt",
+            "diabetes.txt"
+          ],
+          "latency_ms": 0.135
+        },
+        {
+          "id": "P19",
+          "category": "paraphrased",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "thyroid.txt",
+            "heart_disease.txt"
+          ],
+          "latency_ms": 0.086
+        },
+        {
+          "id": "P20",
+          "category": "paraphrased",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "thyroid.txt"
+          ],
+          "latency_ms": 0.071
+        },
+        {
+          "id": "L01",
+          "category": "layman_symptom",
+          "first_relevant_rank": 2,
+          "rr": 0.5,
+          "top3_sources": [
+            "fever.txt",
+            "diabetes.txt"
+          ],
+          "latency_ms": 0.08
+        },
+        {
+          "id": "L02",
+          "category": "layman_symptom",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "heart_disease.txt",
+            "thyroid.txt",
+            "fever.txt"
+          ],
+          "latency_ms": 0.088
+        },
+        {
+          "id": "L03",
+          "category": "layman_symptom",
+          "first_relevant_rank": null,
+          "rr": 0.0,
+          "top3_sources": [
+            "nutrition.txt",
+            "fever.txt"
+          ],
+          "latency_ms": 0.077
+        },
+        {
+          "id": "L04",
+          "category": "layman_symptom",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "asthma.txt",
+            "anemia.txt",
+            "heart_disease.txt"
+          ],
+          "latency_ms": 0.089
+        },
+        {
+          "id": "L05",
+          "category": "layman_symptom",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "fever.txt"
+          ],
+          "latency_ms": 0.06
+        },
+        {
+          "id": "L06",
+          "category": "layman_symptom",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "hypertension.txt",
+            "thyroid.txt",
+            "fever.txt"
+          ],
+          "latency_ms": 0.093
+        },
+        {
+          "id": "L07",
+          "category": "layman_symptom",
+          "first_relevant_rank": null,
+          "rr": 0.0,
+          "top3_sources": [
+            "fever.txt",
+            "thyroid.txt",
+            "asthma.txt"
+          ],
+          "latency_ms": 0.077
+        },
+        {
+          "id": "L08",
+          "category": "layman_symptom",
+          "first_relevant_rank": null,
+          "rr": 0.0,
+          "top3_sources": [
+            "asthma.txt",
+            "diabetes.txt"
+          ],
+          "latency_ms": 0.071
+        },
+        {
+          "id": "L09",
+          "category": "layman_symptom",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "nutrition.txt",
+            "thyroid.txt",
+            "fever.txt"
+          ],
+          "latency_ms": 0.096
+        },
+        {
+          "id": "L10",
+          "category": "layman_symptom",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "thyroid.txt",
+            "asthma.txt",
+            "fever.txt"
+          ],
+          "latency_ms": 0.091
+        },
+        {
+          "id": "M01",
+          "category": "multi_condition",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "heart_disease.txt",
+            "hypertension.txt",
+            "diabetes.txt"
+          ],
+          "latency_ms": 0.121
+        },
+        {
+          "id": "M02",
+          "category": "multi_condition",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "heart_disease.txt",
+            "diabetes.txt",
+            "immunity.txt"
+          ],
+          "latency_ms": 0.117
+        },
+        {
+          "id": "M03",
+          "category": "multi_condition",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "nutrition.txt",
+            "anemia.txt",
+            "immunity.txt"
+          ],
+          "latency_ms": 0.116
+        },
+        {
+          "id": "M04",
+          "category": "multi_condition",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "diabetes.txt",
+            "hypertension.txt",
+            "heart_disease.txt"
+          ],
+          "latency_ms": 0.137
+        },
+        {
+          "id": "M05",
+          "category": "multi_condition",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "mental_health.txt",
+            "immunity.txt",
+            "heart_disease.txt"
+          ],
+          "latency_ms": 0.112
+        },
+        {
+          "id": "M06",
+          "category": "multi_condition",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "thyroid.txt",
+            "anemia.txt",
+            "mental_health.txt"
+          ],
+          "latency_ms": 0.101
+        },
+        {
+          "id": "M07",
+          "category": "multi_condition",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "heart_disease.txt",
+            "asthma.txt",
+            "fever.txt"
+          ],
+          "latency_ms": 0.103
+        },
+        {
+          "id": "M08",
+          "category": "multi_condition",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "heart_disease.txt",
+            "diabetes.txt",
+            "nutrition.txt"
+          ],
+          "latency_ms": 0.124
+        },
+        {
+          "id": "M09",
+          "category": "multi_condition",
+          "first_relevant_rank": 2,
+          "rr": 0.5,
+          "top3_sources": [
+            "immunity.txt",
+            "fever.txt",
+            "diabetes.txt"
+          ],
+          "latency_ms": 0.095
+        },
+        {
+          "id": "M10",
+          "category": "multi_condition",
+          "first_relevant_rank": 2,
+          "rr": 0.5,
+          "top3_sources": [
+            "mental_health.txt",
+            "diabetes.txt",
+            "thyroid.txt"
+          ],
+          "latency_ms": 0.096
+        },
+        {
+          "id": "A01",
+          "category": "ambiguous",
+          "first_relevant_rank": null,
+          "rr": 0.0,
+          "top3_sources": [],
+          "latency_ms": 0.034
+        },
+        {
+          "id": "A02",
+          "category": "ambiguous",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "nutrition.txt",
+            "diabetes.txt",
+            "mental_health.txt"
+          ],
+          "latency_ms": 0.08
+        },
+        {
+          "id": "A03",
+          "category": "ambiguous",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "diabetes.txt",
+            "anemia.txt",
+            "immunity.txt"
+          ],
+          "latency_ms": 0.091
+        },
+        {
+          "id": "A04",
+          "category": "ambiguous",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "anemia.txt",
+            "asthma.txt",
+            "heart_disease.txt"
+          ],
+          "latency_ms": 0.072
+        },
+        {
+          "id": "A05",
+          "category": "ambiguous",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "heart_disease.txt",
+            "diabetes.txt",
+            "thyroid.txt"
+          ],
+          "latency_ms": 0.094
+        }
+      ]
+    },
+    "semantic": {
+      "mode": "semantic",
+      "answerable_count": 45,
+      "absent_count": 10,
+      "recall_at_1": 0.65,
+      "recall_at_3": 0.8611,
+      "recall_at_5": 0.8722,
+      "precision_at_3": 0.4667,
+      "mrr": 0.8667,
+      "absent_zero_hit_rate": 0.7,
+      "latency_p50_ms": 0.097,
+      "latency_p95_ms": 0.235,
+      "category_mrr": {
+        "ambiguous": 0.8,
+        "layman_symptom": 0.65,
+        "multi_condition": 0.95,
+        "paraphrased": 0.95
+      },
+      "per_query": [
+        {
+          "id": "P01",
+          "category": "paraphrased",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "diabetes.txt",
+            "thyroid.txt",
+            "mental_health.txt"
+          ],
+          "latency_ms": 0.112
+        },
+        {
+          "id": "P02",
+          "category": "paraphrased",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "diabetes.txt",
+            "nutrition.txt",
+            "hypertension.txt"
+          ],
+          "latency_ms": 0.107
+        },
+        {
+          "id": "P03",
+          "category": "paraphrased",
+          "first_relevant_rank": 2,
+          "rr": 0.5,
+          "top3_sources": [
+            "diabetes.txt",
+            "heart_disease.txt",
+            "mental_health.txt"
+          ],
+          "latency_ms": 0.112
+        },
+        {
+          "id": "P04",
+          "category": "paraphrased",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "heart_disease.txt",
+            "diabetes.txt",
+            "hypertension.txt"
+          ],
+          "latency_ms": 0.128
+        },
+        {
+          "id": "P05",
+          "category": "paraphrased",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "anemia.txt",
+            "thyroid.txt",
+            "diabetes.txt"
+          ],
+          "latency_ms": 0.125
+        },
+        {
+          "id": "P06",
+          "category": "paraphrased",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "anemia.txt",
+            "nutrition.txt",
+            "immunity.txt"
+          ],
+          "latency_ms": 0.135
+        },
+        {
+          "id": "P07",
+          "category": "paraphrased",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "asthma.txt"
+          ],
+          "latency_ms": 0.077
+        },
+        {
+          "id": "P08",
+          "category": "paraphrased",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "asthma.txt",
+            "heart_disease.txt",
+            "diabetes.txt"
+          ],
+          "latency_ms": 0.093
+        },
+        {
+          "id": "P09",
+          "category": "paraphrased",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "fever.txt",
+            "diabetes.txt",
+            "anemia.txt"
+          ],
+          "latency_ms": 0.115
+        },
+        {
+          "id": "P10",
+          "category": "paraphrased",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "fever.txt",
+            "hypertension.txt",
+            "heart_disease.txt"
+          ],
+          "latency_ms": 0.193
+        },
+        {
+          "id": "P11",
+          "category": "paraphrased",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "hypertension.txt",
+            "fever.txt",
+            "heart_disease.txt"
+          ],
+          "latency_ms": 0.089
+        },
+        {
+          "id": "P12",
+          "category": "paraphrased",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "hypertension.txt",
+            "nutrition.txt",
+            "immunity.txt"
+          ],
+          "latency_ms": 0.122
+        },
+        {
+          "id": "P13",
+          "category": "paraphrased",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "immunity.txt",
+            "fever.txt",
+            "hypertension.txt"
+          ],
+          "latency_ms": 0.097
+        },
+        {
+          "id": "P14",
+          "category": "paraphrased",
+          "first_relevant_rank": 2,
+          "rr": 0.5,
+          "top3_sources": [
+            "mental_health.txt",
+            "immunity.txt",
+            "fever.txt"
+          ],
+          "latency_ms": 0.108
+        },
+        {
+          "id": "P15",
+          "category": "paraphrased",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "mental_health.txt",
+            "hypertension.txt",
+            "diabetes.txt"
+          ],
+          "latency_ms": 0.111
+        },
+        {
+          "id": "P16",
+          "category": "paraphrased",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "mental_health.txt",
+            "fever.txt",
+            "asthma.txt"
+          ],
+          "latency_ms": 0.101
+        },
+        {
+          "id": "P17",
+          "category": "paraphrased",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "nutrition.txt",
+            "mental_health.txt",
+            "anemia.txt"
+          ],
+          "latency_ms": 0.097
+        },
+        {
+          "id": "P18",
+          "category": "paraphrased",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "nutrition.txt",
+            "immunity.txt",
+            "diabetes.txt"
+          ],
+          "latency_ms": 0.125
+        },
+        {
+          "id": "P19",
+          "category": "paraphrased",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "thyroid.txt",
+            "heart_disease.txt"
+          ],
+          "latency_ms": 0.079
+        },
+        {
+          "id": "P20",
+          "category": "paraphrased",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "thyroid.txt"
+          ],
+          "latency_ms": 0.068
+        },
+        {
+          "id": "L01",
+          "category": "layman_symptom",
+          "first_relevant_rank": 2,
+          "rr": 0.5,
+          "top3_sources": [
+            "fever.txt",
+            "diabetes.txt"
+          ],
+          "latency_ms": 0.075
+        },
+        {
+          "id": "L02",
+          "category": "layman_symptom",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "heart_disease.txt",
+            "thyroid.txt",
+            "fever.txt"
+          ],
+          "latency_ms": 0.089
+        },
+        {
+          "id": "L03",
+          "category": "layman_symptom",
+          "first_relevant_rank": null,
+          "rr": 0.0,
+          "top3_sources": [
+            "nutrition.txt",
+            "fever.txt"
+          ],
+          "latency_ms": 0.073
+        },
+        {
+          "id": "L04",
+          "category": "layman_symptom",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "asthma.txt",
+            "anemia.txt",
+            "heart_disease.txt"
+          ],
+          "latency_ms": 0.089
+        },
+        {
+          "id": "L05",
+          "category": "layman_symptom",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "fever.txt"
+          ],
+          "latency_ms": 0.061
+        },
+        {
+          "id": "L06",
+          "category": "layman_symptom",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "hypertension.txt",
+            "thyroid.txt",
+            "heart_disease.txt"
+          ],
+          "latency_ms": 0.091
+        },
+        {
+          "id": "L07",
+          "category": "layman_symptom",
+          "first_relevant_rank": null,
+          "rr": 0.0,
+          "top3_sources": [
+            "fever.txt",
+            "thyroid.txt",
+            "asthma.txt"
+          ],
+          "latency_ms": 0.081
+        },
+        {
+          "id": "L08",
+          "category": "layman_symptom",
+          "first_relevant_rank": null,
+          "rr": 0.0,
+          "top3_sources": [
+            "asthma.txt",
+            "diabetes.txt"
+          ],
+          "latency_ms": 0.07
+        },
+        {
+          "id": "L09",
+          "category": "layman_symptom",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "nutrition.txt",
+            "thyroid.txt",
+            "fever.txt"
+          ],
+          "latency_ms": 0.096
+        },
+        {
+          "id": "L10",
+          "category": "layman_symptom",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "thyroid.txt",
+            "asthma.txt",
+            "fever.txt"
+          ],
+          "latency_ms": 0.089
+        },
+        {
+          "id": "M01",
+          "category": "multi_condition",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "heart_disease.txt",
+            "hypertension.txt",
+            "diabetes.txt"
+          ],
+          "latency_ms": 0.127
+        },
+        {
+          "id": "M02",
+          "category": "multi_condition",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "heart_disease.txt",
+            "diabetes.txt",
+            "immunity.txt"
+          ],
+          "latency_ms": 0.127
+        },
+        {
+          "id": "M03",
+          "category": "multi_condition",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "nutrition.txt",
+            "anemia.txt",
+            "immunity.txt"
+          ],
+          "latency_ms": 0.134
+        },
+        {
+          "id": "M04",
+          "category": "multi_condition",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "diabetes.txt",
+            "hypertension.txt",
+            "heart_disease.txt"
+          ],
+          "latency_ms": 0.158
+        },
+        {
+          "id": "M05",
+          "category": "multi_condition",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "mental_health.txt",
+            "immunity.txt",
+            "heart_disease.txt"
+          ],
+          "latency_ms": 0.143
+        },
+        {
+          "id": "M06",
+          "category": "multi_condition",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "thyroid.txt",
+            "anemia.txt",
+            "mental_health.txt"
+          ],
+          "latency_ms": 0.232
+        },
+        {
+          "id": "M07",
+          "category": "multi_condition",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "heart_disease.txt",
+            "asthma.txt",
+            "fever.txt"
+          ],
+          "latency_ms": 0.2
+        },
+        {
+          "id": "M08",
+          "category": "multi_condition",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "heart_disease.txt",
+            "diabetes.txt",
+            "nutrition.txt"
+          ],
+          "latency_ms": 0.242
+        },
+        {
+          "id": "M09",
+          "category": "multi_condition",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "fever.txt",
+            "immunity.txt",
+            "diabetes.txt"
+          ],
+          "latency_ms": 0.304
+        },
+        {
+          "id": "M10",
+          "category": "multi_condition",
+          "first_relevant_rank": 2,
+          "rr": 0.5,
+          "top3_sources": [
+            "mental_health.txt",
+            "diabetes.txt",
+            "thyroid.txt"
+          ],
+          "latency_ms": 0.321
+        },
+        {
+          "id": "A01",
+          "category": "ambiguous",
+          "first_relevant_rank": null,
+          "rr": 0.0,
+          "top3_sources": [],
+          "latency_ms": 0.067
+        },
+        {
+          "id": "A02",
+          "category": "ambiguous",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "nutrition.txt",
+            "diabetes.txt",
+            "mental_health.txt"
+          ],
+          "latency_ms": 0.118
+        },
+        {
+          "id": "A03",
+          "category": "ambiguous",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "diabetes.txt",
+            "anemia.txt",
+            "immunity.txt"
+          ],
+          "latency_ms": 0.132
+        },
+        {
+          "id": "A04",
+          "category": "ambiguous",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "anemia.txt",
+            "asthma.txt",
+            "heart_disease.txt"
+          ],
+          "latency_ms": 0.086
+        },
+        {
+          "id": "A05",
+          "category": "ambiguous",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "heart_disease.txt",
+            "diabetes.txt",
+            "thyroid.txt"
+          ],
+          "latency_ms": 0.113
+        }
+      ]
+    },
+    "hybrid": {
+      "mode": "hybrid",
+      "answerable_count": 45,
+      "absent_count": 10,
+      "recall_at_1": 0.65,
+      "recall_at_3": 0.8611,
+      "recall_at_5": 0.8722,
+      "precision_at_3": 0.4667,
+      "mrr": 0.8667,
+      "absent_zero_hit_rate": 0.7,
+      "latency_p50_ms": 0.142,
+      "latency_p95_ms": 0.188,
+      "category_mrr": {
+        "ambiguous": 0.8,
+        "layman_symptom": 0.65,
+        "multi_condition": 0.95,
+        "paraphrased": 0.95
+      },
+      "per_query": [
+        {
+          "id": "P01",
+          "category": "paraphrased",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "diabetes.txt",
+            "thyroid.txt",
+            "mental_health.txt"
+          ],
+          "latency_ms": 0.186
+        },
+        {
+          "id": "P02",
+          "category": "paraphrased",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "diabetes.txt",
+            "nutrition.txt",
+            "hypertension.txt"
+          ],
+          "latency_ms": 0.155
+        },
+        {
+          "id": "P03",
+          "category": "paraphrased",
+          "first_relevant_rank": 2,
+          "rr": 0.5,
+          "top3_sources": [
+            "diabetes.txt",
+            "heart_disease.txt",
+            "mental_health.txt"
+          ],
+          "latency_ms": 0.157
+        },
+        {
+          "id": "P04",
+          "category": "paraphrased",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "heart_disease.txt",
+            "diabetes.txt",
+            "hypertension.txt"
+          ],
+          "latency_ms": 0.161
+        },
+        {
+          "id": "P05",
+          "category": "paraphrased",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "anemia.txt",
+            "thyroid.txt",
+            "diabetes.txt"
+          ],
+          "latency_ms": 0.184
+        },
+        {
+          "id": "P06",
+          "category": "paraphrased",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "anemia.txt",
+            "nutrition.txt",
+            "immunity.txt"
+          ],
+          "latency_ms": 0.184
+        },
+        {
+          "id": "P07",
+          "category": "paraphrased",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "asthma.txt"
+          ],
+          "latency_ms": 0.11
+        },
+        {
+          "id": "P08",
+          "category": "paraphrased",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "asthma.txt",
+            "heart_disease.txt",
+            "diabetes.txt"
+          ],
+          "latency_ms": 0.131
+        },
+        {
+          "id": "P09",
+          "category": "paraphrased",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "fever.txt",
+            "diabetes.txt",
+            "anemia.txt"
+          ],
+          "latency_ms": 0.164
+        },
+        {
+          "id": "P10",
+          "category": "paraphrased",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "fever.txt",
+            "hypertension.txt",
+            "mental_health.txt"
+          ],
+          "latency_ms": 0.151
+        },
+        {
+          "id": "P11",
+          "category": "paraphrased",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "hypertension.txt",
+            "fever.txt",
+            "heart_disease.txt"
+          ],
+          "latency_ms": 0.163
+        },
+        {
+          "id": "P12",
+          "category": "paraphrased",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "hypertension.txt",
+            "nutrition.txt",
+            "immunity.txt"
+          ],
+          "latency_ms": 0.188
+        },
+        {
+          "id": "P13",
+          "category": "paraphrased",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "immunity.txt",
+            "fever.txt",
+            "hypertension.txt"
+          ],
+          "latency_ms": 0.155
+        },
+        {
+          "id": "P14",
+          "category": "paraphrased",
+          "first_relevant_rank": 2,
+          "rr": 0.5,
+          "top3_sources": [
+            "mental_health.txt",
+            "immunity.txt",
+            "fever.txt"
+          ],
+          "latency_ms": 0.169
+        },
+        {
+          "id": "P15",
+          "category": "paraphrased",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "mental_health.txt",
+            "hypertension.txt",
+            "diabetes.txt"
+          ],
+          "latency_ms": 0.172
+        },
+        {
+          "id": "P16",
+          "category": "paraphrased",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "mental_health.txt",
+            "fever.txt",
+            "asthma.txt"
+          ],
+          "latency_ms": 0.16
+        },
+        {
+          "id": "P17",
+          "category": "paraphrased",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "nutrition.txt",
+            "mental_health.txt",
+            "anemia.txt"
+          ],
+          "latency_ms": 0.154
+        },
+        {
+          "id": "P18",
+          "category": "paraphrased",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "nutrition.txt",
+            "immunity.txt",
+            "diabetes.txt"
+          ],
+          "latency_ms": 0.19
+        },
+        {
+          "id": "P19",
+          "category": "paraphrased",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "thyroid.txt",
+            "heart_disease.txt"
+          ],
+          "latency_ms": 0.129
+        },
+        {
+          "id": "P20",
+          "category": "paraphrased",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "thyroid.txt"
+          ],
+          "latency_ms": 0.111
+        },
+        {
+          "id": "L01",
+          "category": "layman_symptom",
+          "first_relevant_rank": 2,
+          "rr": 0.5,
+          "top3_sources": [
+            "fever.txt",
+            "diabetes.txt"
+          ],
+          "latency_ms": 0.124
+        },
+        {
+          "id": "L02",
+          "category": "layman_symptom",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "heart_disease.txt",
+            "thyroid.txt",
+            "fever.txt"
+          ],
+          "latency_ms": 0.157
+        },
+        {
+          "id": "L03",
+          "category": "layman_symptom",
+          "first_relevant_rank": null,
+          "rr": 0.0,
+          "top3_sources": [
+            "nutrition.txt",
+            "fever.txt"
+          ],
+          "latency_ms": 0.122
+        },
+        {
+          "id": "L04",
+          "category": "layman_symptom",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "asthma.txt",
+            "anemia.txt",
+            "heart_disease.txt"
+          ],
+          "latency_ms": 0.136
+        },
+        {
+          "id": "L05",
+          "category": "layman_symptom",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "fever.txt"
+          ],
+          "latency_ms": 0.1
+        },
+        {
+          "id": "L06",
+          "category": "layman_symptom",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "hypertension.txt",
+            "thyroid.txt",
+            "fever.txt"
+          ],
+          "latency_ms": 0.29
+        },
+        {
+          "id": "L07",
+          "category": "layman_symptom",
+          "first_relevant_rank": null,
+          "rr": 0.0,
+          "top3_sources": [
+            "fever.txt",
+            "thyroid.txt",
+            "asthma.txt"
+          ],
+          "latency_ms": 0.144
+        },
+        {
+          "id": "L08",
+          "category": "layman_symptom",
+          "first_relevant_rank": null,
+          "rr": 0.0,
+          "top3_sources": [
+            "asthma.txt",
+            "diabetes.txt"
+          ],
+          "latency_ms": 0.123
+        },
+        {
+          "id": "L09",
+          "category": "layman_symptom",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "nutrition.txt",
+            "thyroid.txt",
+            "fever.txt"
+          ],
+          "latency_ms": 0.156
+        },
+        {
+          "id": "L10",
+          "category": "layman_symptom",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "thyroid.txt",
+            "asthma.txt",
+            "fever.txt"
+          ],
+          "latency_ms": 0.14
+        },
+        {
+          "id": "M01",
+          "category": "multi_condition",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "heart_disease.txt",
+            "hypertension.txt",
+            "diabetes.txt"
+          ],
+          "latency_ms": 0.182
+        },
+        {
+          "id": "M02",
+          "category": "multi_condition",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "heart_disease.txt",
+            "diabetes.txt",
+            "immunity.txt"
+          ],
+          "latency_ms": 0.171
+        },
+        {
+          "id": "M03",
+          "category": "multi_condition",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "nutrition.txt",
+            "anemia.txt",
+            "immunity.txt"
+          ],
+          "latency_ms": 0.172
+        },
+        {
+          "id": "M04",
+          "category": "multi_condition",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "diabetes.txt",
+            "hypertension.txt",
+            "heart_disease.txt"
+          ],
+          "latency_ms": 0.21
+        },
+        {
+          "id": "M05",
+          "category": "multi_condition",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "mental_health.txt",
+            "immunity.txt",
+            "heart_disease.txt"
+          ],
+          "latency_ms": 0.166
+        },
+        {
+          "id": "M06",
+          "category": "multi_condition",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "thyroid.txt",
+            "anemia.txt",
+            "mental_health.txt"
+          ],
+          "latency_ms": 0.151
+        },
+        {
+          "id": "M07",
+          "category": "multi_condition",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "heart_disease.txt",
+            "asthma.txt",
+            "fever.txt"
+          ],
+          "latency_ms": 0.142
+        },
+        {
+          "id": "M08",
+          "category": "multi_condition",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "heart_disease.txt",
+            "diabetes.txt",
+            "nutrition.txt"
+          ],
+          "latency_ms": 0.181
+        },
+        {
+          "id": "M09",
+          "category": "multi_condition",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "fever.txt",
+            "immunity.txt",
+            "diabetes.txt"
+          ],
+          "latency_ms": 0.131
+        },
+        {
+          "id": "M10",
+          "category": "multi_condition",
+          "first_relevant_rank": 2,
+          "rr": 0.5,
+          "top3_sources": [
+            "mental_health.txt",
+            "diabetes.txt",
+            "thyroid.txt"
+          ],
+          "latency_ms": 0.133
+        },
+        {
+          "id": "A01",
+          "category": "ambiguous",
+          "first_relevant_rank": null,
+          "rr": 0.0,
+          "top3_sources": [],
+          "latency_ms": 0.06
+        },
+        {
+          "id": "A02",
+          "category": "ambiguous",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "nutrition.txt",
+            "diabetes.txt",
+            "mental_health.txt"
+          ],
+          "latency_ms": 0.121
+        },
+        {
+          "id": "A03",
+          "category": "ambiguous",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "diabetes.txt",
+            "anemia.txt",
+            "immunity.txt"
+          ],
+          "latency_ms": 0.129
+        },
+        {
+          "id": "A04",
+          "category": "ambiguous",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "anemia.txt",
+            "asthma.txt",
+            "heart_disease.txt"
+          ],
+          "latency_ms": 0.106
+        },
+        {
+          "id": "A05",
+          "category": "ambiguous",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "heart_disease.txt",
+            "diabetes.txt",
+            "thyroid.txt"
+          ],
+          "latency_ms": 0.13
+        }
+      ]
+    }
+  }
+}

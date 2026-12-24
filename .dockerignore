@@ -1,0 +1,15 @@
+.git
+.github
+.venv
+venv
+__pycache__
+*.pyc
+*.pyo
+.env
+*.key
+*.log
+temp.pdf
+experiments
+docs
+.DS_Store
+Thumbs.db

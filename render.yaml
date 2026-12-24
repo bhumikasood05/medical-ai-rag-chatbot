@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: medrag-ai
+    runtime: python
+    plan: free
+    buildCommand: pip install --upgrade pip && pip install starlette uvicorn python-multipart pypdf python-dotenv pillow pandas streamlit
+    startCommand: python -m uvicorn server:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /api/status
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.9
+      - key: GROQ_API_KEY
+        sync: false # Set securely in Render Dashboard (optional — Demo Mode works without it)

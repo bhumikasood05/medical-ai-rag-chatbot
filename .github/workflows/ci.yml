@@ -1,0 +1,53 @@
+name: MedRAG AI CI
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+    branches: ["main"]
+
+jobs:
+  test-and-benchmark:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.11", "3.12"]
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python ${{ matrix.python-version }}
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Install lightweight runtime dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install starlette uvicorn python-multipart pypdf python-dotenv pillow pandas streamlit
+
+      - name: Run unit, clinical safety, and prompt-injection tests
+        run: python -m unittest discover -s tests -v
+
+      - name: Run 55-question retrieval ablation benchmark
+        run: python -m evaluation.retrieval_benchmark
+
+      - name: Run 14-scenario clinical safety audit
+        run: python -m evaluation.run_safety_audit
+
+      - name: Validate deployment configuration files
+        run: |
+          python -c "import pathlib; assert pathlib.Path('Dockerfile').exists(); assert pathlib.Path('render.yaml').exists(); assert pathlib.Path('server.py').exists(); assert pathlib.Path('app.py').exists(); print('Deployment configs verified.')"
+
+      - name: Upload benchmark and safety reports
+        if: matrix.python-version == '3.11'
+        uses: actions/upload-artifact@v4
+        with:
+          name: medrag-evaluation-reports
+          path: |
+            evaluation/benchmark_results.json
+            evaluation/BENCHMARK_REPORT.md
+            evaluation/benchmark_comparison.png
+            evaluation/safety_results.json
+            evaluation/SAFETY_REPORT.md

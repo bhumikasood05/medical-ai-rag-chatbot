@@ -66,7 +66,7 @@ class TestHybridRetrieverAndSafety(unittest.TestCase):
             strict_mode=True,
             groq_api_key="",
         )
-        self.assertEqual(resp.mode, "grounded-empty")
+        self.assertIn(resp.mode, ("grounded-empty", "safety-refusal"))
         self.assertEqual(len(resp.citations), 0)
         self.assertIn("dosage", resp.answer.lower())
 
