@@ -18,6 +18,7 @@ from pathlib import Path
 from typing import Dict, List, Sequence
 
 from src.document_loader import load_sample_knowledge_base
+from src.rag_pipeline import answer_question
 from src.retriever import HybridRetriever
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
@@ -55,6 +56,7 @@ def evaluate_mode(
     precision_at_3: List[float] = []
     reciprocal_ranks: List[float] = []
     latencies: List[float] = []
+    e2e_latencies: List[float] = []
     cat_stats: Dict[str, List[float]] = {}
     per_query: List[dict] = []
 
@@ -64,6 +66,16 @@ def evaluate_mode(
         hits = retriever.search(item["query"], top_k=5, mode=mode)
         dt_ms = (time.perf_counter() - t0) * 1000.0
         latencies.append(dt_ms)
+
+        e2e_resp = answer_question(
+            retriever,
+            item["query"],
+            top_k=5,
+            retrieval_mode=mode,
+            strict_mode=True,
+            groq_api_key="",
+        )
+        e2e_latencies.append(e2e_resp.latency_ms)
 
         # Deduplicate ranked source files preserving first-seen rank.
         ranked_sources: List[str] = []
@@ -123,6 +135,8 @@ def evaluate_mode(
         "absent_zero_hit_rate": round(absent_zero_hits / max(1, len(absent)), 4),
         "latency_p50_ms": round(percentile(latencies, 50), 3),
         "latency_p95_ms": round(percentile(latencies, 95), 3),
+        "e2e_latency_p50_ms": round(percentile(e2e_latencies, 50), 3),
+        "e2e_latency_p95_ms": round(percentile(e2e_latencies, 95), 3),
         "category_mrr": {
             cat: round(sum(vals) / len(vals), 4) for cat, vals in sorted(cat_stats.items())
         },
@@ -232,8 +246,10 @@ def write_markdown_report(summary: dict, chart_created: bool) -> None:
         f"| Precision@3 | {res['bm25']['precision_at_3']*100:.1f}% | {res['semantic']['precision_at_3']*100:.1f}% | {res['hybrid']['precision_at_3']*100:.1f}% |",
         f"| MRR | {res['bm25']['mrr']:.3f} | {res['semantic']['mrr']:.3f} | {res['hybrid']['mrr']:.3f} |",
         f"| Absent Zero-Hit Rate | {res['bm25']['absent_zero_hit_rate']*100:.1f}% | {res['semantic']['absent_zero_hit_rate']*100:.1f}% | {res['hybrid']['absent_zero_hit_rate']*100:.1f}% |",
-        f"| Latency p50 (ms) | {res['bm25']['latency_p50_ms']:.3f} | {res['semantic']['latency_p50_ms']:.3f} | {res['hybrid']['latency_p50_ms']:.3f} |",
-        f"| Latency p95 (ms) | {res['bm25']['latency_p95_ms']:.3f} | {res['semantic']['latency_p95_ms']:.3f} | {res['hybrid']['latency_p95_ms']:.3f} |",
+        f"| Retrieval Latency p50 (ms) | {res['bm25']['latency_p50_ms']:.3f} | {res['semantic']['latency_p50_ms']:.3f} | {res['hybrid']['latency_p50_ms']:.3f} |",
+        f"| Retrieval Latency p95 (ms) | {res['bm25']['latency_p95_ms']:.3f} | {res['semantic']['latency_p95_ms']:.3f} | {res['hybrid']['latency_p95_ms']:.3f} |",
+        f"| End-to-End Latency p50 (ms) | {res['bm25']['e2e_latency_p50_ms']:.3f} | {res['semantic']['e2e_latency_p50_ms']:.3f} | {res['hybrid']['e2e_latency_p50_ms']:.3f} |",
+        f"| End-to-End Latency p95 (ms) | {res['bm25']['e2e_latency_p95_ms']:.3f} | {res['semantic']['e2e_latency_p95_ms']:.3f} | {res['hybrid']['e2e_latency_p95_ms']:.3f} |",
         "",
     ]
 

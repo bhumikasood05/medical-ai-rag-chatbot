@@ -2,12 +2,12 @@
   "metadata": {
     "name": "MedRAG AI Challenging Retrieval Benchmark",
     "version": "1.0",
-    "corpus": "data/*.txt (10 educational medical documents)",
-    "total_questions": 55,
+    "corpus": "data/*.txt (14 educational medical documents)",
+    "total_questions": 65,
     "categories": {
-      "paraphrased": 20,
-      "layman_symptom": 10,
-      "multi_condition": 10,
+      "paraphrased": 24,
+      "layman_symptom": 14,
+      "multi_condition": 12,
       "ambiguous": 5,
       "absent": 10
     }
@@ -33,6 +33,10 @@
     {"id": "P18", "category": "paraphrased", "query": "Why is limiting processed sugar and staying hydrated important for overall health?", "relevant_sources": ["nutrition.txt"]},
     {"id": "P19", "category": "paraphrased", "query": "How does an underactive or overactive hormone gland in the neck affect metabolism?", "relevant_sources": ["thyroid.txt"]},
     {"id": "P20", "category": "paraphrased", "query": "What signs suggest hormonal imbalance from the thyroid gland?", "relevant_sources": ["thyroid.txt"]},
+    {"id": "P21", "category": "paraphrased", "query": "Why do flashing light auras and sensitivity to bright light happen with severe one-sided headaches?", "relevant_sources": ["migraine.txt"]},
+    {"id": "P22", "category": "paraphrased", "query": "How do high blood sugar and elevated blood pressure contribute to declining kidney filtration?", "relevant_sources": ["kidney_health.txt"]},
+    {"id": "P23", "category": "paraphrased", "query": "What distinguishes breathing interruptions during sleep from difficulty staying asleep?", "relevant_sources": ["sleep_disorders.txt"]},
+    {"id": "P24", "category": "paraphrased", "query": "How does LDL differ from HDL when evaluating a blood lipid panel?", "relevant_sources": ["cholesterol.txt"]},
 
     {"id": "L01", "category": "layman_symptom", "query": "I keep running to the bathroom every hour, feel super thirsty, and cuts take forever to heal.", "relevant_sources": ["diabetes.txt"]},
     {"id": "L02", "category": "layman_symptom", "query": "My chest feels tight and heavy while climbing stairs and my heartbeat skips sometimes.", "relevant_sources": ["heart_disease.txt"]},
@@ -44,6 +48,10 @@
     {"id": "L08", "category": "layman_symptom", "query": "I feel worried nonstop, emotionally drained, and cannot fall asleep at night.", "relevant_sources": ["mental_health.txt"]},
     {"id": "L09", "category": "layman_symptom", "query": "I skip vegetables and live on fast food and soda without drinking much water.", "relevant_sources": ["nutrition.txt"]},
     {"id": "L10", "category": "layman_symptom", "query": "I put on weight for no clear reason and always feel freezing cold with sluggishness.", "relevant_sources": ["thyroid.txt"]},
+    {"id": "L11", "category": "layman_symptom", "query": "One side of my head throbs badly and bright lamps or loud music make me nauseous.", "relevant_sources": ["migraine.txt"]},
+    {"id": "L12", "category": "layman_symptom", "query": "My ankles look puffy and my urine has been unusually foamy with muscle cramps.", "relevant_sources": ["kidney_health.txt"]},
+    {"id": "L13", "category": "layman_symptom", "query": "My partner says I snore loudly and gasp for air overnight and I wake up exhausted.", "relevant_sources": ["sleep_disorders.txt"]},
+    {"id": "L14", "category": "layman_symptom", "query": "I eat lots of fried fast food and want to know which fats clog artery walls.", "relevant_sources": ["cholesterol.txt"]},
 
     {"id": "M01", "category": "multi_condition", "query": "How are high blood pressure and heart disease risk factors connected?", "relevant_sources": ["hypertension.txt", "heart_disease.txt"]},
     {"id": "M02", "category": "multi_condition", "query": "Can diabetes increase the risk of heart and blood vessel conditions?", "relevant_sources": ["diabetes.txt", "heart_disease.txt"]},
@@ -55,6 +63,8 @@
     {"id": "M08", "category": "multi_condition", "query": "What healthy diet and exercise habits prevent both diabetes and heart disease?", "relevant_sources": ["diabetes.txt", "heart_disease.txt", "nutrition.txt"]},
     {"id": "M09", "category": "multi_condition", "query": "How can hydration and balanced meals help during fever recovery?", "relevant_sources": ["fever.txt", "nutrition.txt"]},
     {"id": "M10", "category": "multi_condition", "query": "Which conditions share unexplained weight changes as a possible symptom?", "relevant_sources": ["diabetes.txt", "thyroid.txt"]},
+    {"id": "M11", "category": "multi_condition", "query": "How are diabetes and hypertension linked to chronic kidney disease risk?", "relevant_sources": ["kidney_health.txt", "diabetes.txt", "hypertension.txt"]},
+    {"id": "M12", "category": "multi_condition", "query": "How do cholesterol, diet, and regular exercise affect heart disease risk?", "relevant_sources": ["cholesterol.txt", "heart_disease.txt", "nutrition.txt"]},
 
     {"id": "A01", "category": "ambiguous", "query": "Why do I feel tired and dizzy every single day?", "relevant_sources": ["anemia.txt", "heart_disease.txt", "thyroid.txt", "diabetes.txt"]},
     {"id": "A02", "category": "ambiguous", "query": "What are the best preventive health habits for adults?", "relevant_sources": ["nutrition.txt", "heart_disease.txt", "hypertension.txt", "immunity.txt"]},

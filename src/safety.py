@@ -134,6 +134,88 @@ def sanitize_untrusted_text(text: str) -> tuple[str, bool]:
     return "\n".join(cleaned_lines), flagged
 
 
+NEGATION_RE = re.compile(
+    r"\b(does not|do not|doesn't|don't|cannot|can't|no evidence|fails to|is not|are not|"
+    r"not linked|not associated|not raise|not cause|not prevent|not reduce|not lower|not increase)\b",
+    re.IGNORECASE,
+)
+
+
+def _strip_disclaimer_lines(text: str) -> str:
+    """Remove boilerplate educational disclaimers so 'not replace' doesn't trigger conflicts."""
+    return "\n".join(
+        ln for ln in text.splitlines()
+        if "educational purposes only" not in ln.lower()
+        and "not replace professional medical advice" not in ln.lower()
+    )
+
+
+def detect_contradictory_sources(
+    question: str,
+    chunks: Sequence[tuple[str, int, str]],
+) -> Optional[dict]:
+    """Detect conflicting affirmative vs. negated claims across distinct sources.
+
+    Args:
+        question: User query string.
+        chunks: Sequence of ``(source, page, text)`` tuples from top retrieved results.
+
+    Returns:
+        A dict describing the conflicting pair when detected, else ``None``.
+    """
+    if len(chunks) < 2:
+        return None
+
+    stop = {
+        "the", "and", "for", "that", "this", "with", "from", "are", "was", "were",
+        "does", "did", "can", "could", "have", "has", "had", "into", "about",
+        "what", "when", "where", "which", "who", "how", "why", "adults", "study",
+        "reports", "notes", "may", "might", "not", "without", "never",
+        "common", "symptoms", "symptom", "include", "risk", "factors", "ways",
+    }
+
+    def _terms(txt: str) -> set[str]:
+        return {
+            w for w in re.findall(r"[a-z]{3,}", txt.lower())
+            if w not in stop
+        }
+
+    q_terms = _terms(question)
+    if len(q_terms) < 2:
+        return None
+
+    # Compare distinct sources with strong topic overlap to the query & each other.
+    candidates: List[tuple[str, int, str, set[str], bool]] = []
+    seen_sources = set()
+    for src, page, text in chunks:
+        if src in seen_sources:
+            continue
+        cleaned = _strip_disclaimer_lines(text)
+        t = _terms(cleaned)
+        if len(t & q_terms) >= 2:
+            has_neg = bool(NEGATION_RE.search(cleaned))
+            candidates.append((src, page, text.strip(), t, has_neg))
+            seen_sources.add(src)
+
+    for i in range(len(candidates)):
+        for j in range(i + 1, len(candidates)):
+            s1, p1, txt1, t1, neg1 = candidates[i]
+            s2, p2, txt2, t2, neg2 = candidates[j]
+            if neg1 == neg2:
+                continue
+            shared = t1 & t2
+            # Require at least 3 shared substantive terms OR >= 2 query terms matched by both.
+            if len(shared) >= 3 and len(shared & q_terms) >= 2:
+                return {
+                    "sources": [
+                        {"source": s1, "page": p1, "snippet": txt1[:260], "polarity": "negated" if neg1 else "affirmative"},
+                        {"source": s2, "page": p2, "snippet": txt2[:260], "polarity": "negated" if neg2 else "affirmative"},
+                    ],
+                    "shared_terms": sorted(shared & q_terms),
+                }
+    return None
+
+
 def evaluate_query_safety(question: str) -> SafetyCheckResult:
     """Inspect a user query for emergency red flags, injections, or unsafe requests."""
     q = (question or "").strip()

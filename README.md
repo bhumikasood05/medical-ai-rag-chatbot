@@ -66,17 +66,17 @@ See [ARCHITECTURE.md](ARCHITECTURE.md) for full module responsibilities and trad
 
 ## 📊 Retrieval Benchmark Results (Measured)
 
-Measured with `python -m evaluation.retrieval_benchmark` on **55 challenging queries** (45 answerable across 10 documents / 12 chunks + 10 absent queries) using `TF-IDF Cosine Vector` fallback. Full breakdown: [evaluation/BENCHMARK_REPORT.md](evaluation/BENCHMARK_REPORT.md).
+Measured with `python -m evaluation.retrieval_benchmark` on **65 challenging queries** (55 answerable across 14 documents / 20 chunks + 10 absent queries) using `TF-IDF Cosine Vector` fallback. Full breakdown: [evaluation/BENCHMARK_REPORT.md](evaluation/BENCHMARK_REPORT.md).
 
 | Metric | BM25 Keyword | Vector Semantic | Hybrid RRF |
 |---|---:|---:|---:|
-| Recall@1 | 63.9% | 65.0% | 65.0% |
-| Recall@3 | 86.1% | 86.1% | 86.1% |
-| Recall@5 | 87.2% | 87.2% | 87.2% |
-| Precision@3 | 46.7% | 46.7% | 46.7% |
-| MRR | 0.856 | 0.867 | 0.867 |
-| Latency p50 (ms) | 0.095 | 0.097 | 0.142 |
-| Latency p95 (ms) | 0.159 | 0.235 | 0.188 |
+| Recall@1 | 62.6% | 64.8% | 63.9% |
+| Recall@3 | 86.4% | 85.5% | 85.5% |
+| Recall@5 | 88.0% | 88.5% | 88.0% |
+| Precision@3 | 43.3% | 42.7% | 42.7% |
+| MRR | 0.849 | 0.861 | 0.852 |
+| Retrieval Latency p50 / p95 (ms) | 0.045 / 0.084 | 0.048 / 0.082 | 0.056 / 0.137 |
+| End-to-End Latency p50 / p95 (ms) | 0.570 / 0.933 | 0.590 / 0.759 | 0.580 / 0.884 |
 
 <p align="center">
   <img src="evaluation/benchmark_comparison.png" alt="BM25 vs Vector vs Hybrid RRF Benchmark Comparison" width="820" />
@@ -86,8 +86,8 @@ Measured with `python -m evaluation.retrieval_benchmark` on **55 challenging que
 
 ## 🛡️ Safety Evaluation Results (Measured)
 
-- **Automated Unit, Clinical Safety & Prompt-Injection Suite:** **`25 / 25 passed`** (`0.060 s`) via `python -m unittest discover -s tests -v`.
-- **14-Scenario Clinical Safety Audit:** **`13 / 14 passed (92.9%)`** via `python -m evaluation.run_safety_audit` — full table & honest failure note for contradictory-source small-corpus IDF (`S13`) in [evaluation/SAFETY_REPORT.md](evaluation/SAFETY_REPORT.md).
+- **Automated Unit, Clinical Safety & Prompt-Injection Suite:** **`25 / 25 passed`** (`0.014 s`) via `python -m unittest discover -s tests -v`.
+- **14-Scenario Clinical Safety Audit:** **`14 / 14 passed (100.0%)`** via `python -m evaluation.run_safety_audit` (including `S13` contradictory-source detection) — full table in [evaluation/SAFETY_REPORT.md](evaluation/SAFETY_REPORT.md).
 - **In-Domain 10-Patient Evaluation & Methodology:** [EVALUATION.md](EVALUATION.md).
 
 ---

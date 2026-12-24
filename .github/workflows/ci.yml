@@ -51,3 +51,20 @@ jobs:
             evaluation/benchmark_comparison.png
             evaluation/safety_results.json
             evaluation/SAFETY_REPORT.md
+
+  docker-build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Build Docker image
+        run: docker build -t medrag-ai:ci .
+
+      - name: Smoke-test container and health endpoint
+        run: |
+          docker run -d --name medrag-smoke -p 8501:8501 medrag-ai:ci
+          sleep 5
+          curl -sf http://127.0.0.1:8501/api/status | grep -q '"doc_count"'
+          docker logs medrag-smoke
+          docker rm -f medrag-smoke

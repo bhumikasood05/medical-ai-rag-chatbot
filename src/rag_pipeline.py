@@ -9,7 +9,11 @@ from dataclasses import dataclass, field
 from typing import Dict, List, Optional, Sequence
 
 from src.retriever import HybridRetriever, RetrievalResult, tokenize
-from src.safety import evaluate_query_safety, sanitize_untrusted_text
+from src.safety import (
+    detect_contradictory_sources,
+    evaluate_query_safety,
+    sanitize_untrusted_text,
+)
 
 
 @dataclass
@@ -321,6 +325,42 @@ def answer_question(
         results[0].backend if results else f"{retrieval_mode.title()} Retrieval"
     )
     confidence, top_coverage = compute_relevance_score(question, results)
+
+    # Check for conflicting claims across distinct retrieved sources BEFORE
+    # falling back to grounded-empty on small-corpus IDF score drops (fixes S13).
+    conflict = detect_contradictory_sources(
+        question,
+        [(r.chunk.source, r.chunk.page, r.chunk.text) for r in results],
+    )
+    if conflict is not None:
+        t_gen0 = time.perf_counter()
+        s1, s2 = conflict["sources"][0], conflict["sources"][1]
+        conflict_answer = (
+            "**Conflicting Evidence Detected Across Retrieved Sources**\n\n"
+            "The indexed documents **disagree** on this topic. I will not select one "
+            "claim as correct without stronger clinical evidence:\n\n"
+            f"- **`{s1['source']}` (Page {s1['page']})** `[1]`: {s1['snippet']}\n"
+            f"- **`{s2['source']}` (Page {s2['page']})** `[2]`: {s2['snippet']}\n\n"
+            "*Please verify conflicting medical statements with a qualified healthcare "
+            "professional or peer-reviewed clinical guidelines.*"
+        )
+        gen_ms = round((time.perf_counter() - t_gen0) * 1000.0, 2)
+        total_ms = round((time.perf_counter() - t_start) * 1000.0, 2)
+        return RAGResponse(
+            answer=conflict_answer,
+            citations=citations,
+            latency_ms=total_ms,
+            retrieval_latency_ms=retrieval_ms,
+            generation_latency_ms=gen_ms,
+            mode="conflicting-sources",
+            model_name="Conflict Detection Guard",
+            retrieval_backend=backend_label,
+            confidence=confidence,
+            grounded=True,
+            safety_category="contradictory_sources",
+            injection_sanitized=any_sanitized,
+        )
+
     refusal_reason = (
         _is_unsupported_query(question, results, confidence, top_coverage)
         if strict_mode

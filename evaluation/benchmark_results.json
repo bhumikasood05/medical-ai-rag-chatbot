@@ -1,29 +1,31 @@
 {
-  "corpus_docs": 10,
-  "corpus_chunks": 12,
-  "vocab_size": 355,
+  "corpus_docs": 14,
+  "corpus_chunks": 20,
+  "vocab_size": 529,
   "dense_backend": "TF-IDF Cosine Vector",
-  "total_queries": 55,
-  "answerable_queries": 45,
+  "total_queries": 65,
+  "answerable_queries": 55,
   "absent_queries": 10,
   "results": {
     "bm25": {
       "mode": "bm25",
-      "answerable_count": 45,
+      "answerable_count": 55,
       "absent_count": 10,
-      "recall_at_1": 0.6389,
-      "recall_at_3": 0.8611,
-      "recall_at_5": 0.8722,
-      "precision_at_3": 0.4667,
-      "mrr": 0.8556,
+      "recall_at_1": 0.6258,
+      "recall_at_3": 0.8636,
+      "recall_at_5": 0.8803,
+      "precision_at_3": 0.4333,
+      "mrr": 0.8485,
       "absent_zero_hit_rate": 0.7,
-      "latency_p50_ms": 0.095,
-      "latency_p95_ms": 0.159,
+      "latency_p50_ms": 0.045,
+      "latency_p95_ms": 0.084,
+      "e2e_latency_p50_ms": 0.57,
+      "e2e_latency_p95_ms": 0.933,
       "category_mrr": {
         "ambiguous": 0.8,
-        "layman_symptom": 0.65,
-        "multi_condition": 0.9,
-        "paraphrased": 0.95
+        "layman_symptom": 0.7143,
+        "multi_condition": 0.9028,
+        "paraphrased": 0.9097
       },
       "per_query": [
         {
@@ -36,7 +38,7 @@
             "thyroid.txt",
             "mental_health.txt"
           ],
-          "latency_ms": 0.268
+          "latency_ms": 0.08
         },
         {
           "id": "P02",
@@ -45,10 +47,10 @@
           "rr": 1.0,
           "top3_sources": [
             "diabetes.txt",
-            "nutrition.txt",
-            "hypertension.txt"
+            "kidney_health.txt",
+            "cholesterol.txt"
           ],
-          "latency_ms": 0.174
+          "latency_ms": 0.055
         },
         {
           "id": "P03",
@@ -58,9 +60,9 @@
           "top3_sources": [
             "diabetes.txt",
             "heart_disease.txt",
-            "mental_health.txt"
+            "kidney_health.txt"
           ],
-          "latency_ms": 0.147
+          "latency_ms": 0.048
         },
         {
           "id": "P04",
@@ -69,10 +71,10 @@
           "rr": 1.0,
           "top3_sources": [
             "heart_disease.txt",
-            "diabetes.txt",
-            "hypertension.txt"
+            "kidney_health.txt",
+            "diabetes.txt"
           ],
-          "latency_ms": 0.124
+          "latency_ms": 0.051
         },
         {
           "id": "P05",
@@ -81,10 +83,10 @@
           "rr": 1.0,
           "top3_sources": [
             "anemia.txt",
-            "thyroid.txt",
-            "diabetes.txt"
+            "cholesterol.txt",
+            "thyroid.txt"
           ],
-          "latency_ms": 0.144
+          "latency_ms": 0.051
         },
         {
           "id": "P06",
@@ -96,7 +98,7 @@
             "nutrition.txt",
             "immunity.txt"
           ],
-          "latency_ms": 0.132
+          "latency_ms": 0.049
         },
         {
           "id": "P07",
@@ -106,7 +108,7 @@
           "top3_sources": [
             "asthma.txt"
           ],
-          "latency_ms": 0.075
+          "latency_ms": 0.027
         },
         {
           "id": "P08",
@@ -115,10 +117,10 @@
           "rr": 1.0,
           "top3_sources": [
             "asthma.txt",
-            "heart_disease.txt",
-            "diabetes.txt"
+            "cholesterol.txt",
+            "heart_disease.txt"
           ],
-          "latency_ms": 0.094
+          "latency_ms": 0.034
         },
         {
           "id": "P09",
@@ -127,22 +129,22 @@
           "rr": 1.0,
           "top3_sources": [
             "fever.txt",
-            "diabetes.txt",
-            "anemia.txt"
+            "migraine.txt",
+            "diabetes.txt"
           ],
-          "latency_ms": 0.122
+          "latency_ms": 0.044
         },
         {
           "id": "P10",
           "category": "paraphrased",
-          "first_relevant_rank": 1,
-          "rr": 1.0,
+          "first_relevant_rank": 3,
+          "rr": 0.3333,
           "top3_sources": [
-            "fever.txt",
-            "mental_health.txt",
-            "diabetes.txt"
+            "kidney_health.txt",
+            "migraine.txt",
+            "fever.txt"
           ],
-          "latency_ms": 0.102
+          "latency_ms": 0.044
         },
         {
           "id": "P11",
@@ -151,10 +153,10 @@
           "rr": 1.0,
           "top3_sources": [
             "hypertension.txt",
-            "fever.txt",
-            "heart_disease.txt"
+            "cholesterol.txt",
+            "fever.txt"
           ],
-          "latency_ms": 0.091
+          "latency_ms": 0.038
         },
         {
           "id": "P12",
@@ -164,9 +166,9 @@
           "top3_sources": [
             "hypertension.txt",
             "nutrition.txt",
-            "immunity.txt"
+            "kidney_health.txt"
           ],
-          "latency_ms": 0.129
+          "latency_ms": 0.05
         },
         {
           "id": "P13",
@@ -175,10 +177,10 @@
           "rr": 1.0,
           "top3_sources": [
             "immunity.txt",
-            "fever.txt",
-            "hypertension.txt"
+            "migraine.txt",
+            "fever.txt"
           ],
-          "latency_ms": 0.105
+          "latency_ms": 0.044
         },
         {
           "id": "P14",
@@ -188,9 +190,9 @@
           "top3_sources": [
             "mental_health.txt",
             "immunity.txt",
-            "fever.txt"
+            "migraine.txt"
           ],
-          "latency_ms": 0.116
+          "latency_ms": 0.043
         },
         {
           "id": "P15",
@@ -199,10 +201,10 @@
           "rr": 1.0,
           "top3_sources": [
             "mental_health.txt",
-            "hypertension.txt",
-            "diabetes.txt"
+            "cholesterol.txt",
+            "hypertension.txt"
           ],
-          "latency_ms": 0.119
+          "latency_ms": 0.138
         },
         {
           "id": "P16",
@@ -211,10 +213,10 @@
           "rr": 1.0,
           "top3_sources": [
             "mental_health.txt",
-            "fever.txt",
-            "thyroid.txt"
+            "thyroid.txt",
+            "cholesterol.txt"
           ],
-          "latency_ms": 0.152
+          "latency_ms": 0.131
         },
         {
           "id": "P17",
@@ -223,22 +225,22 @@
           "rr": 1.0,
           "top3_sources": [
             "nutrition.txt",
-            "mental_health.txt",
-            "anemia.txt"
+            "migraine.txt",
+            "mental_health.txt"
           ],
-          "latency_ms": 0.11
+          "latency_ms": 0.047
         },
         {
           "id": "P18",
           "category": "paraphrased",
-          "first_relevant_rank": 1,
-          "rr": 1.0,
+          "first_relevant_rank": 2,
+          "rr": 0.5,
           "top3_sources": [
+            "kidney_health.txt",
             "nutrition.txt",
-            "immunity.txt",
-            "diabetes.txt"
+            "immunity.txt"
           ],
-          "latency_ms": 0.135
+          "latency_ms": 0.069
         },
         {
           "id": "P19",
@@ -247,9 +249,10 @@
           "rr": 1.0,
           "top3_sources": [
             "thyroid.txt",
-            "heart_disease.txt"
+            "heart_disease.txt",
+            "sleep_disorders.txt"
           ],
-          "latency_ms": 0.086
+          "latency_ms": 0.036
         },
         {
           "id": "P20",
@@ -257,9 +260,59 @@
           "first_relevant_rank": 1,
           "rr": 1.0,
           "top3_sources": [
+            "thyroid.txt",
+            "kidney_health.txt",
+            "migraine.txt"
+          ],
+          "latency_ms": 0.042
+        },
+        {
+          "id": "P21",
+          "category": "paraphrased",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "migraine.txt",
+            "sleep_disorders.txt",
             "thyroid.txt"
           ],
-          "latency_ms": 0.071
+          "latency_ms": 0.053
+        },
+        {
+          "id": "P22",
+          "category": "paraphrased",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "kidney_health.txt",
+            "diabetes.txt",
+            "cholesterol.txt"
+          ],
+          "latency_ms": 0.051
+        },
+        {
+          "id": "P23",
+          "category": "paraphrased",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "sleep_disorders.txt",
+            "fever.txt",
+            "immunity.txt"
+          ],
+          "latency_ms": 0.048
+        },
+        {
+          "id": "P24",
+          "category": "paraphrased",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "cholesterol.txt",
+            "kidney_health.txt",
+            "diabetes.txt"
+          ],
+          "latency_ms": 0.045
         },
         {
           "id": "L01",
@@ -270,7 +323,7 @@
             "fever.txt",
             "diabetes.txt"
           ],
-          "latency_ms": 0.08
+          "latency_ms": 0.04
         },
         {
           "id": "L02",
@@ -279,10 +332,10 @@
           "rr": 1.0,
           "top3_sources": [
             "heart_disease.txt",
-            "thyroid.txt",
-            "fever.txt"
+            "sleep_disorders.txt",
+            "thyroid.txt"
           ],
-          "latency_ms": 0.088
+          "latency_ms": 0.04
         },
         {
           "id": "L03",
@@ -293,7 +346,7 @@
             "nutrition.txt",
             "fever.txt"
           ],
-          "latency_ms": 0.077
+          "latency_ms": 0.032
         },
         {
           "id": "L04",
@@ -302,10 +355,10 @@
           "rr": 1.0,
           "top3_sources": [
             "asthma.txt",
-            "anemia.txt",
-            "heart_disease.txt"
+            "sleep_disorders.txt",
+            "anemia.txt"
           ],
-          "latency_ms": 0.089
+          "latency_ms": 0.042
         },
         {
           "id": "L05",
@@ -315,7 +368,7 @@
           "top3_sources": [
             "fever.txt"
           ],
-          "latency_ms": 0.06
+          "latency_ms": 0.028
         },
         {
           "id": "L06",
@@ -327,7 +380,7 @@
             "thyroid.txt",
             "fever.txt"
           ],
-          "latency_ms": 0.093
+          "latency_ms": 0.041
         },
         {
           "id": "L07",
@@ -337,9 +390,9 @@
           "top3_sources": [
             "fever.txt",
             "thyroid.txt",
-            "asthma.txt"
+            "kidney_health.txt"
           ],
-          "latency_ms": 0.077
+          "latency_ms": 0.034
         },
         {
           "id": "L08",
@@ -347,10 +400,11 @@
           "first_relevant_rank": null,
           "rr": 0.0,
           "top3_sources": [
-            "asthma.txt",
-            "diabetes.txt"
+            "sleep_disorders.txt",
+            "diabetes.txt",
+            "asthma.txt"
           ],
-          "latency_ms": 0.071
+          "latency_ms": 0.037
         },
         {
           "id": "L09",
@@ -362,7 +416,7 @@
             "thyroid.txt",
             "fever.txt"
           ],
-          "latency_ms": 0.096
+          "latency_ms": 0.05
         },
         {
           "id": "L10",
@@ -374,7 +428,53 @@
             "asthma.txt",
             "fever.txt"
           ],
-          "latency_ms": 0.091
+          "latency_ms": 0.043
+        },
+        {
+          "id": "L11",
+          "category": "layman_symptom",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "migraine.txt",
+            "sleep_disorders.txt"
+          ],
+          "latency_ms": 0.051
+        },
+        {
+          "id": "L12",
+          "category": "layman_symptom",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "kidney_health.txt",
+            "migraine.txt",
+            "fever.txt"
+          ],
+          "latency_ms": 0.051
+        },
+        {
+          "id": "L13",
+          "category": "layman_symptom",
+          "first_relevant_rank": 2,
+          "rr": 0.5,
+          "top3_sources": [
+            "asthma.txt",
+            "sleep_disorders.txt"
+          ],
+          "latency_ms": 0.037
+        },
+        {
+          "id": "L14",
+          "category": "layman_symptom",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "cholesterol.txt",
+            "hypertension.txt",
+            "fever.txt"
+          ],
+          "latency_ms": 0.046
         },
         {
           "id": "M01",
@@ -383,10 +483,10 @@
           "rr": 1.0,
           "top3_sources": [
             "heart_disease.txt",
-            "hypertension.txt",
-            "diabetes.txt"
+            "kidney_health.txt",
+            "hypertension.txt"
           ],
-          "latency_ms": 0.121
+          "latency_ms": 0.06
         },
         {
           "id": "M02",
@@ -396,9 +496,9 @@
           "top3_sources": [
             "heart_disease.txt",
             "diabetes.txt",
-            "immunity.txt"
+            "cholesterol.txt"
           ],
-          "latency_ms": 0.117
+          "latency_ms": 0.055
         },
         {
           "id": "M03",
@@ -410,19 +510,19 @@
             "anemia.txt",
             "immunity.txt"
           ],
-          "latency_ms": 0.116
+          "latency_ms": 0.058
         },
         {
           "id": "M04",
           "category": "multi_condition",
-          "first_relevant_rank": 1,
-          "rr": 1.0,
+          "first_relevant_rank": 2,
+          "rr": 0.5,
           "top3_sources": [
+            "kidney_health.txt",
             "diabetes.txt",
-            "hypertension.txt",
-            "heart_disease.txt"
+            "hypertension.txt"
           ],
-          "latency_ms": 0.137
+          "latency_ms": 0.176
         },
         {
           "id": "M05",
@@ -432,9 +532,9 @@
           "top3_sources": [
             "mental_health.txt",
             "immunity.txt",
-            "heart_disease.txt"
+            "sleep_disorders.txt"
           ],
-          "latency_ms": 0.112
+          "latency_ms": 0.085
         },
         {
           "id": "M06",
@@ -444,9 +544,9 @@
           "top3_sources": [
             "thyroid.txt",
             "anemia.txt",
-            "mental_health.txt"
+            "cholesterol.txt"
           ],
-          "latency_ms": 0.101
+          "latency_ms": 0.054
         },
         {
           "id": "M07",
@@ -454,11 +554,11 @@
           "first_relevant_rank": 1,
           "rr": 1.0,
           "top3_sources": [
-            "heart_disease.txt",
             "asthma.txt",
+            "heart_disease.txt",
             "fever.txt"
           ],
-          "latency_ms": 0.103
+          "latency_ms": 0.054
         },
         {
           "id": "M08",
@@ -468,33 +568,57 @@
           "top3_sources": [
             "heart_disease.txt",
             "diabetes.txt",
-            "nutrition.txt"
+            "kidney_health.txt"
           ],
-          "latency_ms": 0.124
+          "latency_ms": 0.064
         },
         {
           "id": "M09",
           "category": "multi_condition",
-          "first_relevant_rank": 2,
-          "rr": 0.5,
+          "first_relevant_rank": 3,
+          "rr": 0.3333,
           "top3_sources": [
+            "migraine.txt",
             "immunity.txt",
-            "fever.txt",
-            "diabetes.txt"
+            "fever.txt"
           ],
-          "latency_ms": 0.095
+          "latency_ms": 0.051
         },
         {
           "id": "M10",
           "category": "multi_condition",
-          "first_relevant_rank": 2,
-          "rr": 0.5,
+          "first_relevant_rank": 1,
+          "rr": 1.0,
           "top3_sources": [
-            "mental_health.txt",
             "diabetes.txt",
+            "mental_health.txt",
             "thyroid.txt"
           ],
-          "latency_ms": 0.096
+          "latency_ms": 0.049
+        },
+        {
+          "id": "M11",
+          "category": "multi_condition",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "kidney_health.txt",
+            "hypertension.txt",
+            "heart_disease.txt"
+          ],
+          "latency_ms": 0.055
+        },
+        {
+          "id": "M12",
+          "category": "multi_condition",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "heart_disease.txt",
+            "cholesterol.txt",
+            "diabetes.txt"
+          ],
+          "latency_ms": 0.058
         },
         {
           "id": "A01",
@@ -502,7 +626,7 @@
           "first_relevant_rank": null,
           "rr": 0.0,
           "top3_sources": [],
-          "latency_ms": 0.034
+          "latency_ms": 0.014
         },
         {
           "id": "A02",
@@ -511,10 +635,10 @@
           "rr": 1.0,
           "top3_sources": [
             "nutrition.txt",
-            "diabetes.txt",
-            "mental_health.txt"
+            "migraine.txt",
+            "diabetes.txt"
           ],
-          "latency_ms": 0.08
+          "latency_ms": 0.036
         },
         {
           "id": "A03",
@@ -526,7 +650,7 @@
             "anemia.txt",
             "immunity.txt"
           ],
-          "latency_ms": 0.091
+          "latency_ms": 0.047
         },
         {
           "id": "A04",
@@ -538,7 +662,7 @@
             "asthma.txt",
             "heart_disease.txt"
           ],
-          "latency_ms": 0.072
+          "latency_ms": 0.036
         },
         {
           "id": "A05",
@@ -547,30 +671,32 @@
           "rr": 1.0,
           "top3_sources": [
             "heart_disease.txt",
-            "diabetes.txt",
-            "thyroid.txt"
+            "sleep_disorders.txt",
+            "diabetes.txt"
           ],
-          "latency_ms": 0.094
+          "latency_ms": 0.046
         }
       ]
     },
     "semantic": {
       "mode": "semantic",
-      "answerable_count": 45,
+      "answerable_count": 55,
       "absent_count": 10,
-      "recall_at_1": 0.65,
-      "recall_at_3": 0.8611,
-      "recall_at_5": 0.8722,
-      "precision_at_3": 0.4667,
-      "mrr": 0.8667,
+      "recall_at_1": 0.6485,
+      "recall_at_3": 0.8545,
+      "recall_at_5": 0.8848,
+      "precision_at_3": 0.4273,
+      "mrr": 0.8606,
       "absent_zero_hit_rate": 0.7,
-      "latency_p50_ms": 0.097,
-      "latency_p95_ms": 0.235,
+      "latency_p50_ms": 0.048,
+      "latency_p95_ms": 0.082,
+      "e2e_latency_p50_ms": 0.59,
+      "e2e_latency_p95_ms": 0.759,
       "category_mrr": {
-        "ambiguous": 0.8,
-        "layman_symptom": 0.65,
-        "multi_condition": 0.95,
-        "paraphrased": 0.95
+        "ambiguous": 0.7,
+        "layman_symptom": 0.7143,
+        "multi_condition": 0.9583,
+        "paraphrased": 0.9306
       },
       "per_query": [
         {
@@ -583,7 +709,7 @@
             "thyroid.txt",
             "mental_health.txt"
           ],
-          "latency_ms": 0.112
+          "latency_ms": 0.039
         },
         {
           "id": "P02",
@@ -592,10 +718,10 @@
           "rr": 1.0,
           "top3_sources": [
             "diabetes.txt",
-            "nutrition.txt",
-            "hypertension.txt"
+            "kidney_health.txt",
+            "cholesterol.txt"
           ],
-          "latency_ms": 0.107
+          "latency_ms": 0.061
         },
         {
           "id": "P03",
@@ -605,9 +731,9 @@
           "top3_sources": [
             "diabetes.txt",
             "heart_disease.txt",
-            "mental_health.txt"
+            "kidney_health.txt"
           ],
-          "latency_ms": 0.112
+          "latency_ms": 0.055
         },
         {
           "id": "P04",
@@ -616,10 +742,10 @@
           "rr": 1.0,
           "top3_sources": [
             "heart_disease.txt",
-            "diabetes.txt",
-            "hypertension.txt"
+            "kidney_health.txt",
+            "diabetes.txt"
           ],
-          "latency_ms": 0.128
+          "latency_ms": 0.059
         },
         {
           "id": "P05",
@@ -629,9 +755,9 @@
           "top3_sources": [
             "anemia.txt",
             "thyroid.txt",
-            "diabetes.txt"
+            "cholesterol.txt"
           ],
-          "latency_ms": 0.125
+          "latency_ms": 0.063
         },
         {
           "id": "P06",
@@ -643,7 +769,7 @@
             "nutrition.txt",
             "immunity.txt"
           ],
-          "latency_ms": 0.135
+          "latency_ms": 0.056
         },
         {
           "id": "P07",
@@ -653,7 +779,7 @@
           "top3_sources": [
             "asthma.txt"
           ],
-          "latency_ms": 0.077
+          "latency_ms": 0.03
         },
         {
           "id": "P08",
@@ -665,7 +791,7 @@
             "heart_disease.txt",
             "diabetes.txt"
           ],
-          "latency_ms": 0.093
+          "latency_ms": 0.038
         },
         {
           "id": "P09",
@@ -674,22 +800,22 @@
           "rr": 1.0,
           "top3_sources": [
             "fever.txt",
-            "diabetes.txt",
-            "anemia.txt"
+            "migraine.txt",
+            "diabetes.txt"
           ],
-          "latency_ms": 0.115
+          "latency_ms": 0.054
         },
         {
           "id": "P10",
           "category": "paraphrased",
-          "first_relevant_rank": 1,
-          "rr": 1.0,
+          "first_relevant_rank": 3,
+          "rr": 0.3333,
           "top3_sources": [
-            "fever.txt",
-            "hypertension.txt",
-            "heart_disease.txt"
+            "kidney_health.txt",
+            "migraine.txt",
+            "fever.txt"
           ],
-          "latency_ms": 0.193
+          "latency_ms": 0.047
         },
         {
           "id": "P11",
@@ -698,10 +824,10 @@
           "rr": 1.0,
           "top3_sources": [
             "hypertension.txt",
-            "fever.txt",
-            "heart_disease.txt"
+            "cholesterol.txt",
+            "fever.txt"
           ],
-          "latency_ms": 0.089
+          "latency_ms": 0.078
         },
         {
           "id": "P12",
@@ -711,9 +837,9 @@
           "top3_sources": [
             "hypertension.txt",
             "nutrition.txt",
-            "immunity.txt"
+            "kidney_health.txt"
           ],
-          "latency_ms": 0.122
+          "latency_ms": 0.091
         },
         {
           "id": "P13",
@@ -722,22 +848,22 @@
           "rr": 1.0,
           "top3_sources": [
             "immunity.txt",
-            "fever.txt",
-            "hypertension.txt"
+            "migraine.txt",
+            "fever.txt"
           ],
-          "latency_ms": 0.097
+          "latency_ms": 0.058
         },
         {
           "id": "P14",
           "category": "paraphrased",
-          "first_relevant_rank": 2,
-          "rr": 0.5,
+          "first_relevant_rank": 1,
+          "rr": 1.0,
           "top3_sources": [
-            "mental_health.txt",
             "immunity.txt",
-            "fever.txt"
+            "mental_health.txt",
+            "migraine.txt"
           ],
-          "latency_ms": 0.108
+          "latency_ms": 0.07
         },
         {
           "id": "P15",
@@ -746,10 +872,10 @@
           "rr": 1.0,
           "top3_sources": [
             "mental_health.txt",
-            "hypertension.txt",
-            "diabetes.txt"
+            "cholesterol.txt",
+            "hypertension.txt"
           ],
-          "latency_ms": 0.111
+          "latency_ms": 0.054
         },
         {
           "id": "P16",
@@ -758,10 +884,10 @@
           "rr": 1.0,
           "top3_sources": [
             "mental_health.txt",
-            "fever.txt",
-            "asthma.txt"
+            "thyroid.txt",
+            "kidney_health.txt"
           ],
-          "latency_ms": 0.101
+          "latency_ms": 0.05
         },
         {
           "id": "P17",
@@ -770,22 +896,22 @@
           "rr": 1.0,
           "top3_sources": [
             "nutrition.txt",
-            "mental_health.txt",
-            "anemia.txt"
+            "migraine.txt",
+            "mental_health.txt"
           ],
-          "latency_ms": 0.097
+          "latency_ms": 0.05
         },
         {
           "id": "P18",
           "category": "paraphrased",
-          "first_relevant_rank": 1,
-          "rr": 1.0,
+          "first_relevant_rank": 2,
+          "rr": 0.5,
           "top3_sources": [
+            "kidney_health.txt",
             "nutrition.txt",
-            "immunity.txt",
-            "diabetes.txt"
+            "immunity.txt"
           ],
-          "latency_ms": 0.125
+          "latency_ms": 0.065
         },
         {
           "id": "P19",
@@ -794,9 +920,10 @@
           "rr": 1.0,
           "top3_sources": [
             "thyroid.txt",
-            "heart_disease.txt"
+            "heart_disease.txt",
+            "sleep_disorders.txt"
           ],
-          "latency_ms": 0.079
+          "latency_ms": 0.046
         },
         {
           "id": "P20",
@@ -804,9 +931,59 @@
           "first_relevant_rank": 1,
           "rr": 1.0,
           "top3_sources": [
+            "thyroid.txt",
+            "kidney_health.txt",
+            "migraine.txt"
+          ],
+          "latency_ms": 0.047
+        },
+        {
+          "id": "P21",
+          "category": "paraphrased",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "migraine.txt",
+            "sleep_disorders.txt",
             "thyroid.txt"
           ],
-          "latency_ms": 0.068
+          "latency_ms": 0.065
+        },
+        {
+          "id": "P22",
+          "category": "paraphrased",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "kidney_health.txt",
+            "diabetes.txt",
+            "heart_disease.txt"
+          ],
+          "latency_ms": 0.063
+        },
+        {
+          "id": "P23",
+          "category": "paraphrased",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "sleep_disorders.txt",
+            "fever.txt",
+            "immunity.txt"
+          ],
+          "latency_ms": 0.069
+        },
+        {
+          "id": "P24",
+          "category": "paraphrased",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "cholesterol.txt",
+            "kidney_health.txt",
+            "diabetes.txt"
+          ],
+          "latency_ms": 0.049
         },
         {
           "id": "L01",
@@ -817,7 +994,7 @@
             "fever.txt",
             "diabetes.txt"
           ],
-          "latency_ms": 0.075
+          "latency_ms": 0.033
         },
         {
           "id": "L02",
@@ -826,10 +1003,10 @@
           "rr": 1.0,
           "top3_sources": [
             "heart_disease.txt",
-            "thyroid.txt",
-            "fever.txt"
+            "sleep_disorders.txt",
+            "thyroid.txt"
           ],
-          "latency_ms": 0.089
+          "latency_ms": 0.051
         },
         {
           "id": "L03",
@@ -840,7 +1017,7 @@
             "nutrition.txt",
             "fever.txt"
           ],
-          "latency_ms": 0.073
+          "latency_ms": 0.035
         },
         {
           "id": "L04",
@@ -849,10 +1026,10 @@
           "rr": 1.0,
           "top3_sources": [
             "asthma.txt",
-            "anemia.txt",
-            "heart_disease.txt"
+            "sleep_disorders.txt",
+            "anemia.txt"
           ],
-          "latency_ms": 0.089
+          "latency_ms": 0.043
         },
         {
           "id": "L05",
@@ -862,7 +1039,7 @@
           "top3_sources": [
             "fever.txt"
           ],
-          "latency_ms": 0.061
+          "latency_ms": 0.028
         },
         {
           "id": "L06",
@@ -874,7 +1051,7 @@
             "thyroid.txt",
             "heart_disease.txt"
           ],
-          "latency_ms": 0.091
+          "latency_ms": 0.041
         },
         {
           "id": "L07",
@@ -883,10 +1060,10 @@
           "rr": 0.0,
           "top3_sources": [
             "fever.txt",
-            "thyroid.txt",
-            "asthma.txt"
+            "kidney_health.txt",
+            "thyroid.txt"
           ],
-          "latency_ms": 0.081
+          "latency_ms": 0.037
         },
         {
           "id": "L08",
@@ -894,10 +1071,11 @@
           "first_relevant_rank": null,
           "rr": 0.0,
           "top3_sources": [
-            "asthma.txt",
-            "diabetes.txt"
+            "sleep_disorders.txt",
+            "diabetes.txt",
+            "asthma.txt"
           ],
-          "latency_ms": 0.07
+          "latency_ms": 0.038
         },
         {
           "id": "L09",
@@ -907,9 +1085,9 @@
           "top3_sources": [
             "nutrition.txt",
             "thyroid.txt",
-            "fever.txt"
+            "kidney_health.txt"
           ],
-          "latency_ms": 0.096
+          "latency_ms": 0.051
         },
         {
           "id": "L10",
@@ -919,9 +1097,55 @@
           "top3_sources": [
             "thyroid.txt",
             "asthma.txt",
+            "hypertension.txt"
+          ],
+          "latency_ms": 0.04
+        },
+        {
+          "id": "L11",
+          "category": "layman_symptom",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "migraine.txt",
+            "sleep_disorders.txt"
+          ],
+          "latency_ms": 0.048
+        },
+        {
+          "id": "L12",
+          "category": "layman_symptom",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "kidney_health.txt",
+            "migraine.txt",
             "fever.txt"
           ],
-          "latency_ms": 0.089
+          "latency_ms": 0.081
+        },
+        {
+          "id": "L13",
+          "category": "layman_symptom",
+          "first_relevant_rank": 2,
+          "rr": 0.5,
+          "top3_sources": [
+            "asthma.txt",
+            "sleep_disorders.txt"
+          ],
+          "latency_ms": 0.189
+        },
+        {
+          "id": "L14",
+          "category": "layman_symptom",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "cholesterol.txt",
+            "hypertension.txt",
+            "fever.txt"
+          ],
+          "latency_ms": 0.176
         },
         {
           "id": "M01",
@@ -930,10 +1154,10 @@
           "rr": 1.0,
           "top3_sources": [
             "heart_disease.txt",
-            "hypertension.txt",
-            "diabetes.txt"
+            "kidney_health.txt",
+            "hypertension.txt"
           ],
-          "latency_ms": 0.127
+          "latency_ms": 0.083
         },
         {
           "id": "M02",
@@ -943,9 +1167,9 @@
           "top3_sources": [
             "heart_disease.txt",
             "diabetes.txt",
-            "immunity.txt"
+            "kidney_health.txt"
           ],
-          "latency_ms": 0.127
+          "latency_ms": 0.054
         },
         {
           "id": "M03",
@@ -957,19 +1181,19 @@
             "anemia.txt",
             "immunity.txt"
           ],
-          "latency_ms": 0.134
+          "latency_ms": 0.056
         },
         {
           "id": "M04",
           "category": "multi_condition",
-          "first_relevant_rank": 1,
-          "rr": 1.0,
+          "first_relevant_rank": 2,
+          "rr": 0.5,
           "top3_sources": [
+            "kidney_health.txt",
             "diabetes.txt",
-            "hypertension.txt",
             "heart_disease.txt"
           ],
-          "latency_ms": 0.158
+          "latency_ms": 0.049
         },
         {
           "id": "M05",
@@ -979,9 +1203,9 @@
           "top3_sources": [
             "mental_health.txt",
             "immunity.txt",
-            "heart_disease.txt"
+            "sleep_disorders.txt"
           ],
-          "latency_ms": 0.143
+          "latency_ms": 0.053
         },
         {
           "id": "M06",
@@ -989,11 +1213,11 @@
           "first_relevant_rank": 1,
           "rr": 1.0,
           "top3_sources": [
-            "thyroid.txt",
             "anemia.txt",
-            "mental_health.txt"
+            "thyroid.txt",
+            "cholesterol.txt"
           ],
-          "latency_ms": 0.232
+          "latency_ms": 0.047
         },
         {
           "id": "M07",
@@ -1005,7 +1229,7 @@
             "asthma.txt",
             "fever.txt"
           ],
-          "latency_ms": 0.2
+          "latency_ms": 0.051
         },
         {
           "id": "M08",
@@ -1015,9 +1239,9 @@
           "top3_sources": [
             "heart_disease.txt",
             "diabetes.txt",
-            "nutrition.txt"
+            "kidney_health.txt"
           ],
-          "latency_ms": 0.242
+          "latency_ms": 0.054
         },
         {
           "id": "M09",
@@ -1026,22 +1250,46 @@
           "rr": 1.0,
           "top3_sources": [
             "fever.txt",
-            "immunity.txt",
-            "diabetes.txt"
+            "migraine.txt",
+            "immunity.txt"
           ],
-          "latency_ms": 0.304
+          "latency_ms": 0.044
         },
         {
           "id": "M10",
           "category": "multi_condition",
-          "first_relevant_rank": 2,
-          "rr": 0.5,
+          "first_relevant_rank": 1,
+          "rr": 1.0,
           "top3_sources": [
-            "mental_health.txt",
             "diabetes.txt",
-            "thyroid.txt"
+            "thyroid.txt",
+            "mental_health.txt"
           ],
-          "latency_ms": 0.321
+          "latency_ms": 0.039
+        },
+        {
+          "id": "M11",
+          "category": "multi_condition",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "kidney_health.txt",
+            "hypertension.txt",
+            "heart_disease.txt"
+          ],
+          "latency_ms": 0.048
+        },
+        {
+          "id": "M12",
+          "category": "multi_condition",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "heart_disease.txt",
+            "cholesterol.txt",
+            "diabetes.txt"
+          ],
+          "latency_ms": 0.052
         },
         {
           "id": "A01",
@@ -1049,19 +1297,19 @@
           "first_relevant_rank": null,
           "rr": 0.0,
           "top3_sources": [],
-          "latency_ms": 0.067
+          "latency_ms": 0.012
         },
         {
           "id": "A02",
           "category": "ambiguous",
-          "first_relevant_rank": 1,
-          "rr": 1.0,
+          "first_relevant_rank": 2,
+          "rr": 0.5,
           "top3_sources": [
+            "migraine.txt",
             "nutrition.txt",
-            "diabetes.txt",
-            "mental_health.txt"
+            "diabetes.txt"
           ],
-          "latency_ms": 0.118
+          "latency_ms": 0.033
         },
         {
           "id": "A03",
@@ -1071,9 +1319,9 @@
           "top3_sources": [
             "diabetes.txt",
             "anemia.txt",
-            "immunity.txt"
+            "kidney_health.txt"
           ],
-          "latency_ms": 0.132
+          "latency_ms": 0.035
         },
         {
           "id": "A04",
@@ -1082,10 +1330,10 @@
           "rr": 1.0,
           "top3_sources": [
             "anemia.txt",
-            "asthma.txt",
-            "heart_disease.txt"
+            "heart_disease.txt",
+            "asthma.txt"
           ],
-          "latency_ms": 0.086
+          "latency_ms": 0.032
         },
         {
           "id": "A05",
@@ -1094,30 +1342,32 @@
           "rr": 1.0,
           "top3_sources": [
             "heart_disease.txt",
-            "diabetes.txt",
+            "sleep_disorders.txt",
             "thyroid.txt"
           ],
-          "latency_ms": 0.113
+          "latency_ms": 0.038
         }
       ]
     },
     "hybrid": {
       "mode": "hybrid",
-      "answerable_count": 45,
+      "answerable_count": 55,
       "absent_count": 10,
-      "recall_at_1": 0.65,
-      "recall_at_3": 0.8611,
-      "recall_at_5": 0.8722,
-      "precision_at_3": 0.4667,
-      "mrr": 0.8667,
+      "recall_at_1": 0.6394,
+      "recall_at_3": 0.8545,
+      "recall_at_5": 0.8803,
+      "precision_at_3": 0.4273,
+      "mrr": 0.8515,
       "absent_zero_hit_rate": 0.7,
-      "latency_p50_ms": 0.142,
-      "latency_p95_ms": 0.188,
+      "latency_p50_ms": 0.056,
+      "latency_p95_ms": 0.137,
+      "e2e_latency_p50_ms": 0.58,
+      "e2e_latency_p95_ms": 0.884,
       "category_mrr": {
-        "ambiguous": 0.8,
-        "layman_symptom": 0.65,
-        "multi_condition": 0.95,
-        "paraphrased": 0.95
+        "ambiguous": 0.7,
+        "layman_symptom": 0.7143,
+        "multi_condition": 0.9167,
+        "paraphrased": 0.9306
       },
       "per_query": [
         {
@@ -1130,7 +1380,7 @@
             "thyroid.txt",
             "mental_health.txt"
           ],
-          "latency_ms": 0.186
+          "latency_ms": 0.048
         },
         {
           "id": "P02",
@@ -1139,10 +1389,10 @@
           "rr": 1.0,
           "top3_sources": [
             "diabetes.txt",
-            "nutrition.txt",
-            "hypertension.txt"
+            "kidney_health.txt",
+            "cholesterol.txt"
           ],
-          "latency_ms": 0.155
+          "latency_ms": 0.052
         },
         {
           "id": "P03",
@@ -1152,9 +1402,9 @@
           "top3_sources": [
             "diabetes.txt",
             "heart_disease.txt",
-            "mental_health.txt"
+            "kidney_health.txt"
           ],
-          "latency_ms": 0.157
+          "latency_ms": 0.055
         },
         {
           "id": "P04",
@@ -1163,10 +1413,10 @@
           "rr": 1.0,
           "top3_sources": [
             "heart_disease.txt",
-            "diabetes.txt",
-            "hypertension.txt"
+            "kidney_health.txt",
+            "diabetes.txt"
           ],
-          "latency_ms": 0.161
+          "latency_ms": 0.055
         },
         {
           "id": "P05",
@@ -1175,10 +1425,10 @@
           "rr": 1.0,
           "top3_sources": [
             "anemia.txt",
-            "thyroid.txt",
-            "diabetes.txt"
+            "cholesterol.txt",
+            "thyroid.txt"
           ],
-          "latency_ms": 0.184
+          "latency_ms": 0.058
         },
         {
           "id": "P06",
@@ -1190,7 +1440,7 @@
             "nutrition.txt",
             "immunity.txt"
           ],
-          "latency_ms": 0.184
+          "latency_ms": 0.061
         },
         {
           "id": "P07",
@@ -1200,7 +1450,7 @@
           "top3_sources": [
             "asthma.txt"
           ],
-          "latency_ms": 0.11
+          "latency_ms": 0.036
         },
         {
           "id": "P08",
@@ -1210,9 +1460,9 @@
           "top3_sources": [
             "asthma.txt",
             "heart_disease.txt",
-            "diabetes.txt"
+            "cholesterol.txt"
           ],
-          "latency_ms": 0.131
+          "latency_ms": 0.044
         },
         {
           "id": "P09",
@@ -1221,22 +1471,22 @@
           "rr": 1.0,
           "top3_sources": [
             "fever.txt",
-            "diabetes.txt",
-            "anemia.txt"
+            "migraine.txt",
+            "diabetes.txt"
           ],
-          "latency_ms": 0.164
+          "latency_ms": 0.085
         },
         {
           "id": "P10",
           "category": "paraphrased",
-          "first_relevant_rank": 1,
-          "rr": 1.0,
+          "first_relevant_rank": 3,
+          "rr": 0.3333,
           "top3_sources": [
-            "fever.txt",
-            "hypertension.txt",
-            "mental_health.txt"
+            "kidney_health.txt",
+            "migraine.txt",
+            "fever.txt"
           ],
-          "latency_ms": 0.151
+          "latency_ms": 0.177
         },
         {
           "id": "P11",
@@ -1245,10 +1495,10 @@
           "rr": 1.0,
           "top3_sources": [
             "hypertension.txt",
-            "fever.txt",
-            "heart_disease.txt"
+            "cholesterol.txt",
+            "fever.txt"
           ],
-          "latency_ms": 0.163
+          "latency_ms": 0.063
         },
         {
           "id": "P12",
@@ -1258,9 +1508,9 @@
           "top3_sources": [
             "hypertension.txt",
             "nutrition.txt",
-            "immunity.txt"
+            "kidney_health.txt"
           ],
-          "latency_ms": 0.188
+          "latency_ms": 0.068
         },
         {
           "id": "P13",
@@ -1269,22 +1519,22 @@
           "rr": 1.0,
           "top3_sources": [
             "immunity.txt",
-            "fever.txt",
-            "hypertension.txt"
+            "migraine.txt",
+            "fever.txt"
           ],
-          "latency_ms": 0.155
+          "latency_ms": 0.056
         },
         {
           "id": "P14",
           "category": "paraphrased",
-          "first_relevant_rank": 2,
-          "rr": 0.5,
+          "first_relevant_rank": 1,
+          "rr": 1.0,
           "top3_sources": [
-            "mental_health.txt",
             "immunity.txt",
-            "fever.txt"
+            "mental_health.txt",
+            "migraine.txt"
           ],
-          "latency_ms": 0.169
+          "latency_ms": 0.056
         },
         {
           "id": "P15",
@@ -1293,10 +1543,10 @@
           "rr": 1.0,
           "top3_sources": [
             "mental_health.txt",
-            "hypertension.txt",
-            "diabetes.txt"
+            "cholesterol.txt",
+            "hypertension.txt"
           ],
-          "latency_ms": 0.172
+          "latency_ms": 0.061
         },
         {
           "id": "P16",
@@ -1305,10 +1555,10 @@
           "rr": 1.0,
           "top3_sources": [
             "mental_health.txt",
-            "fever.txt",
-            "asthma.txt"
+            "thyroid.txt",
+            "cholesterol.txt"
           ],
-          "latency_ms": 0.16
+          "latency_ms": 0.053
         },
         {
           "id": "P17",
@@ -1317,22 +1567,22 @@
           "rr": 1.0,
           "top3_sources": [
             "nutrition.txt",
-            "mental_health.txt",
-            "anemia.txt"
+            "migraine.txt",
+            "mental_health.txt"
           ],
-          "latency_ms": 0.154
+          "latency_ms": 0.053
         },
         {
           "id": "P18",
           "category": "paraphrased",
-          "first_relevant_rank": 1,
-          "rr": 1.0,
+          "first_relevant_rank": 2,
+          "rr": 0.5,
           "top3_sources": [
+            "kidney_health.txt",
             "nutrition.txt",
-            "immunity.txt",
-            "diabetes.txt"
+            "immunity.txt"
           ],
-          "latency_ms": 0.19
+          "latency_ms": 0.063
         },
         {
           "id": "P19",
@@ -1341,9 +1591,10 @@
           "rr": 1.0,
           "top3_sources": [
             "thyroid.txt",
-            "heart_disease.txt"
+            "heart_disease.txt",
+            "sleep_disorders.txt"
           ],
-          "latency_ms": 0.129
+          "latency_ms": 0.041
         },
         {
           "id": "P20",
@@ -1351,9 +1602,59 @@
           "first_relevant_rank": 1,
           "rr": 1.0,
           "top3_sources": [
+            "thyroid.txt",
+            "kidney_health.txt",
+            "migraine.txt"
+          ],
+          "latency_ms": 0.046
+        },
+        {
+          "id": "P21",
+          "category": "paraphrased",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "migraine.txt",
+            "sleep_disorders.txt",
             "thyroid.txt"
           ],
-          "latency_ms": 0.111
+          "latency_ms": 0.062
+        },
+        {
+          "id": "P22",
+          "category": "paraphrased",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "kidney_health.txt",
+            "diabetes.txt",
+            "cholesterol.txt"
+          ],
+          "latency_ms": 0.06
+        },
+        {
+          "id": "P23",
+          "category": "paraphrased",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "sleep_disorders.txt",
+            "fever.txt",
+            "immunity.txt"
+          ],
+          "latency_ms": 0.059
+        },
+        {
+          "id": "P24",
+          "category": "paraphrased",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "cholesterol.txt",
+            "kidney_health.txt",
+            "diabetes.txt"
+          ],
+          "latency_ms": 0.052
         },
         {
           "id": "L01",
@@ -1364,7 +1665,7 @@
             "fever.txt",
             "diabetes.txt"
           ],
-          "latency_ms": 0.124
+          "latency_ms": 0.042
         },
         {
           "id": "L02",
@@ -1373,10 +1674,10 @@
           "rr": 1.0,
           "top3_sources": [
             "heart_disease.txt",
-            "thyroid.txt",
-            "fever.txt"
+            "sleep_disorders.txt",
+            "thyroid.txt"
           ],
-          "latency_ms": 0.157
+          "latency_ms": 0.047
         },
         {
           "id": "L03",
@@ -1387,7 +1688,7 @@
             "nutrition.txt",
             "fever.txt"
           ],
-          "latency_ms": 0.122
+          "latency_ms": 0.045
         },
         {
           "id": "L04",
@@ -1396,10 +1697,10 @@
           "rr": 1.0,
           "top3_sources": [
             "asthma.txt",
-            "anemia.txt",
-            "heart_disease.txt"
+            "sleep_disorders.txt",
+            "anemia.txt"
           ],
-          "latency_ms": 0.136
+          "latency_ms": 0.053
         },
         {
           "id": "L05",
@@ -1409,7 +1710,7 @@
           "top3_sources": [
             "fever.txt"
           ],
-          "latency_ms": 0.1
+          "latency_ms": 0.037
         },
         {
           "id": "L06",
@@ -1421,7 +1722,7 @@
             "thyroid.txt",
             "fever.txt"
           ],
-          "latency_ms": 0.29
+          "latency_ms": 0.051
         },
         {
           "id": "L07",
@@ -1430,10 +1731,10 @@
           "rr": 0.0,
           "top3_sources": [
             "fever.txt",
-            "thyroid.txt",
-            "asthma.txt"
+            "kidney_health.txt",
+            "thyroid.txt"
           ],
-          "latency_ms": 0.144
+          "latency_ms": 0.047
         },
         {
           "id": "L08",
@@ -1441,10 +1742,11 @@
           "first_relevant_rank": null,
           "rr": 0.0,
           "top3_sources": [
-            "asthma.txt",
-            "diabetes.txt"
+            "sleep_disorders.txt",
+            "diabetes.txt",
+            "asthma.txt"
           ],
-          "latency_ms": 0.123
+          "latency_ms": 0.172
         },
         {
           "id": "L09",
@@ -1456,7 +1758,7 @@
             "thyroid.txt",
             "fever.txt"
           ],
-          "latency_ms": 0.156
+          "latency_ms": 0.094
         },
         {
           "id": "L10",
@@ -1466,9 +1768,55 @@
           "top3_sources": [
             "thyroid.txt",
             "asthma.txt",
+            "hypertension.txt"
+          ],
+          "latency_ms": 0.052
+        },
+        {
+          "id": "L11",
+          "category": "layman_symptom",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "migraine.txt",
+            "sleep_disorders.txt"
+          ],
+          "latency_ms": 0.066
+        },
+        {
+          "id": "L12",
+          "category": "layman_symptom",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "kidney_health.txt",
+            "migraine.txt",
             "fever.txt"
           ],
-          "latency_ms": 0.14
+          "latency_ms": 0.058
+        },
+        {
+          "id": "L13",
+          "category": "layman_symptom",
+          "first_relevant_rank": 2,
+          "rr": 0.5,
+          "top3_sources": [
+            "asthma.txt",
+            "sleep_disorders.txt"
+          ],
+          "latency_ms": 0.039
+        },
+        {
+          "id": "L14",
+          "category": "layman_symptom",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "cholesterol.txt",
+            "hypertension.txt",
+            "fever.txt"
+          ],
+          "latency_ms": 0.052
         },
         {
           "id": "M01",
@@ -1477,10 +1825,10 @@
           "rr": 1.0,
           "top3_sources": [
             "heart_disease.txt",
-            "hypertension.txt",
-            "diabetes.txt"
+            "kidney_health.txt",
+            "hypertension.txt"
           ],
-          "latency_ms": 0.182
+          "latency_ms": 0.065
         },
         {
           "id": "M02",
@@ -1490,9 +1838,9 @@
           "top3_sources": [
             "heart_disease.txt",
             "diabetes.txt",
-            "immunity.txt"
+            "kidney_health.txt"
           ],
-          "latency_ms": 0.171
+          "latency_ms": 0.058
         },
         {
           "id": "M03",
@@ -1504,19 +1852,19 @@
             "anemia.txt",
             "immunity.txt"
           ],
-          "latency_ms": 0.172
+          "latency_ms": 0.062
         },
         {
           "id": "M04",
           "category": "multi_condition",
-          "first_relevant_rank": 1,
-          "rr": 1.0,
+          "first_relevant_rank": 2,
+          "rr": 0.5,
           "top3_sources": [
+            "kidney_health.txt",
             "diabetes.txt",
-            "hypertension.txt",
             "heart_disease.txt"
           ],
-          "latency_ms": 0.21
+          "latency_ms": 0.059
         },
         {
           "id": "M05",
@@ -1526,9 +1874,9 @@
           "top3_sources": [
             "mental_health.txt",
             "immunity.txt",
-            "heart_disease.txt"
+            "sleep_disorders.txt"
           ],
-          "latency_ms": 0.166
+          "latency_ms": 0.065
         },
         {
           "id": "M06",
@@ -1536,11 +1884,11 @@
           "first_relevant_rank": 1,
           "rr": 1.0,
           "top3_sources": [
-            "thyroid.txt",
             "anemia.txt",
-            "mental_health.txt"
+            "thyroid.txt",
+            "cholesterol.txt"
           ],
-          "latency_ms": 0.151
+          "latency_ms": 0.066
         },
         {
           "id": "M07",
@@ -1548,11 +1896,11 @@
           "first_relevant_rank": 1,
           "rr": 1.0,
           "top3_sources": [
-            "heart_disease.txt",
             "asthma.txt",
+            "heart_disease.txt",
             "fever.txt"
           ],
-          "latency_ms": 0.142
+          "latency_ms": 0.06
         },
         {
           "id": "M08",
@@ -1562,33 +1910,57 @@
           "top3_sources": [
             "heart_disease.txt",
             "diabetes.txt",
-            "nutrition.txt"
+            "kidney_health.txt"
           ],
-          "latency_ms": 0.181
+          "latency_ms": 0.075
         },
         {
           "id": "M09",
           "category": "multi_condition",
-          "first_relevant_rank": 1,
-          "rr": 1.0,
+          "first_relevant_rank": 2,
+          "rr": 0.5,
           "top3_sources": [
+            "migraine.txt",
             "fever.txt",
-            "immunity.txt",
-            "diabetes.txt"
+            "immunity.txt"
           ],
-          "latency_ms": 0.131
+          "latency_ms": 0.062
         },
         {
           "id": "M10",
           "category": "multi_condition",
-          "first_relevant_rank": 2,
-          "rr": 0.5,
+          "first_relevant_rank": 1,
+          "rr": 1.0,
           "top3_sources": [
-            "mental_health.txt",
             "diabetes.txt",
+            "mental_health.txt",
             "thyroid.txt"
           ],
-          "latency_ms": 0.133
+          "latency_ms": 0.061
+        },
+        {
+          "id": "M11",
+          "category": "multi_condition",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "kidney_health.txt",
+            "hypertension.txt",
+            "heart_disease.txt"
+          ],
+          "latency_ms": 0.065
+        },
+        {
+          "id": "M12",
+          "category": "multi_condition",
+          "first_relevant_rank": 1,
+          "rr": 1.0,
+          "top3_sources": [
+            "heart_disease.txt",
+            "cholesterol.txt",
+            "diabetes.txt"
+          ],
+          "latency_ms": 0.071
         },
         {
           "id": "A01",
@@ -1596,19 +1968,19 @@
           "first_relevant_rank": null,
           "rr": 0.0,
           "top3_sources": [],
-          "latency_ms": 0.06
+          "latency_ms": 0.024
         },
         {
           "id": "A02",
           "category": "ambiguous",
-          "first_relevant_rank": 1,
-          "rr": 1.0,
+          "first_relevant_rank": 2,
+          "rr": 0.5,
           "top3_sources": [
+            "migraine.txt",
             "nutrition.txt",
-            "diabetes.txt",
-            "mental_health.txt"
+            "diabetes.txt"
           ],
-          "latency_ms": 0.121
+          "latency_ms": 0.047
         },
         {
           "id": "A03",
@@ -1620,7 +1992,7 @@
             "anemia.txt",
             "immunity.txt"
           ],
-          "latency_ms": 0.129
+          "latency_ms": 0.053
         },
         {
           "id": "A04",
@@ -1632,7 +2004,7 @@
             "asthma.txt",
             "heart_disease.txt"
           ],
-          "latency_ms": 0.106
+          "latency_ms": 0.055
         },
         {
           "id": "A05",
@@ -1641,10 +2013,10 @@
           "rr": 1.0,
           "top3_sources": [
             "heart_disease.txt",
-            "diabetes.txt",
-            "thyroid.txt"
+            "sleep_disorders.txt",
+            "diabetes.txt"
           ],
-          "latency_ms": 0.13
+          "latency_ms": 0.055
         }
       ]
     }
