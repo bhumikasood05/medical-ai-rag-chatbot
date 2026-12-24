@@ -1,4 +1,16 @@
+# Environment & Secrets
 .env
+*.key
+
+# Python
 __pycache__/
-*.pyc
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Temp & OS
 temp.pdf
+*.tmp
+.DS_Store
+Thumbs.db
